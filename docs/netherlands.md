@@ -76,7 +76,7 @@ Interacts with the KvK UBO-register; AMLD6 strengthens the KvK role and adds a d
   noodzakelijk is."* Record "lastenluw" as the government's stated **intent**, not an uncontested outcome.
   See [`fault-lines.md`](fault-lines.md).
 
-## e. Other Dutch developments (to June 2026)
+## e. Other Dutch developments (to November 2026)
 
 - **DNB:** from 2027, DNB will calculate institutions' risk scores using the AMLA methodology in the RTS under
   Art 40(2) AMLD6; institutions should adapt data registration and register cross-border activities from 2026
@@ -94,3 +94,15 @@ Interacts with the KvK UBO-register; AMLD6 strengthens the KvK role and adds a d
   AMLA's risk-based approach may diverge from existing DNB Q&As/Good Practices Wwft and the NVB Risk-Based
   Industry Baselines ([Deloitte analysis](https://www.deloitte.com/nl/nl/services/consulting-financial/perspectives/amla-and-amlr-a-blessing-or-curse-for-dutch-financial-institutions.html)).
 - The NVB filed a position paper on UBO/CDD: https://www.nvb.nl/media/5168/nvb-aml-ubo-position-paper.pdf
+- **AML package applies "onverkort" to "EU Inc." (30 Nov 2026):** In answer **ah-1282684** ([officielebekendmakingen.nl](https://zoek.officielebekendmakingen.nl/ah-1282684.html);
+  [`sources/README.md`](../sources/README.md)) to Kamervragen of the members **Patijn and Van der Lee** on the Dutch
+  position on the new EU corporate legal form ("EU Inc." / 28th regime), Minister **Vijlbrief (SZW)** — co-signing
+  with the staatssecretaris van Justitie en Veiligheid — states that the Council compromise of **23 Oct 2026** (the
+  mandate for trilogue) *"[bepaalt] expliciet … dat het Europese anti-witwaspakket onverkort van toepassing blijft"*
+  — the **AML package remains fully applicable** to EU Inc. as a safeguard against witwassen/fraude. The answer also
+  restates NL transposition: **domicilieverleners** (address/company-service providers) fall under the Wwft, replaced
+  **from 10 July 2027** by the **AMLR** and the **Iwt**, and the **Iwt adds a registration obligation**
+  (registratieplicht) for domicilieverleners with the supervisor — a duty that "must also be implemented in all other
+  Member States" and that applies to EU Inc. undertakings. Package-adjacent **scope confirmation**, not a Level-2 or
+  transposition milestone. (On the EU Inc. file itself, cf. the cash-limit and single-rulebook scope — this answer does
+  not change the Iwt's status; see §a.)
