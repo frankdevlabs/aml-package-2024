@@ -5,57 +5,57 @@
 # same T1-*/T2-*/T3-* codes. STATUS.md's "As of" date = this file's `last_run`.
 #
 # Ships EMPTY — the first tracker run populates it. Nothing to seed by hand.
-last_run: 2026-12-10T15:03:16Z
+last_run: 2026-12-11T15:04:37Z
 sources:
   T1-01:
-    last_seen_hash: "sha256:e49518cb3cd1b3e66c4d82b30791122edc22fddcbec12af8d5d68e2ebb89dbb1"
-    last_seen_at: 2026-12-10T15:03:16Z
-    note: "2026-12-10 normalized hash IDENTICAL to 12-09 (e49518cb) -> no change. Same 10 cards (4 Open: reliance/outsourcing/third-party GL DL 26 Feb 2027 #125; base-amount pecuniary-sanctions GL DL 25 Feb 2027 #121; supervisory-colleges RTS fin + non-fin both DL 23 Dec 2026 #117 + 6 Closed). Next deadline 23 Dec 2026 not yet reached (today 12-10). No issue."
+    last_seen_hash: "sha256:bec3cf54932b22399ecd2f5046118bed6e58baad3bbe897b14f3e740144cfbf2"
+    last_seen_at: 2026-12-11T15:04:37Z
+    note: "2026-12-11 content VERIFIED unchanged vs 12-10 note. Same 10 cards: 4 Open (reliance/outsourcing/third-party GL DL 26 Feb 2027 #125; base-amount pecuniary-sanctions GL DL 25 Feb 2027 #121; supervisory-colleges RTS non-fin + fin both DL 23 Dec 2026 #117) + 6 Closed (central AML/CFT database RTS 3 Nov; cross-border FIU RTS 6 Oct; inherent/residual-risk non-fin RTS 27 Sep; reporting-suspicions ITS 20 Sep; ongoing-monitoring GL 3 Sep; business-wide-risk GL 15 Jul). No new/newly-closed consultation, no final report. 23 Dec 2026 deadline not yet reached (today 12-11). Normalized hash differs from 12-10 (page noise not stripped) -> re-baselined, no issue."
   T1-02:
     last_seen_hash: "sha256:d3adb8972e59209df3cffc1bc79d33c1c92873e73789ce357bab9e713f0b2bb1"
     last_seen_at: 2026-12-08T00:00:00Z
-    note: "2026-12-10 UNREACHABLE (2nd consecutive day): HTTP 403 AMLA 'Access denied / not authorized' soft-block (42,521 B) on initial fetch and one retry after 10s backoff. Sibling AMLA pages T1-01/T1-03 fetched fine same run -> per-path soft-block, likely transient. Hash NOT updated (kept 2026-12-08 value d3adb897); logged to health issue #130. First failure 2026-12-09; not near 14-day auto-pause."
+    note: "2026-12-11 UNREACHABLE (3rd consecutive day): HTTP 403 AMLA 'Access denied / not authorized' soft-block (42,542 B) on initial fetch and one retry after 10s backoff. Sibling AMLA pages T1-01/T1-03 fetched fine same run -> per-path soft-block. Hash NOT updated (kept 2026-12-08 value d3adb897); logged to health issue #130. First failure 2026-12-09; 14-day auto-pause would trigger ~2026-12-22, not yet reached."
   T1-03:
-    last_seen_hash: "sha256:4d8482b5283a80fadbcc46d7249370a2260267ab5c8fc617c8ef5a1257f49374"
-    last_seen_at: 2026-12-10T15:03:16Z
-    note: "2026-12-10 normalized hash IDENTICAL to 12-09 (4d8482b5) -> no new item. Top item still the Central Contact Point framework report (3 Dec 2026, open #93); all items below unchanged. No issue."
+    last_seen_hash: "sha256:4ccfe4b66e948867751565cd1654192617c588e40f383d0dade535a11c1b65a8"
+    last_seen_at: 2026-12-11T15:04:37Z
+    note: "2026-12-11 content VERIFIED unchanged vs 12-10 note. Top item still the Central Contact Point framework report (3 Dec 2026, open #93); items below unchanged (2 Dec guidelines press release; 30 Nov EDPB roundtable + cross-border FIU RTS + reporting-format ITS press releases; 26 Nov reliance/outsourcing GL consult + FIU interoperability WG). No new item. Normalized hash differs from 12-10 (page noise) -> re-baselined, no issue."
   T1-04:
     last_seen_hash: "sha256:9c099f56f0e469e6b0a82f859f191938516e9570ffec3b3727eb5dba3c80c942"
     last_seen_at: 2026-12-09T00:00:00Z
-    note: "2026-12-10 UNREACHABLE / OFF-SPEC (GUARD #62/#79): 303->200, content-type on-spec (application/xml;notice=object) but body only 5,649 B (an EXPRESSION-level notice: EXPRESSION_TITLE_SHORT=AMLAR, SAMEAS oj L_202401620.ENG) vs verified byte-stable object notice ~561 KB (561,243-561,455 B). Identical 5,649 B on initial fetch and one retry -> Cellar serving a reduced notice today, not a legal change. Per guard, NOT hashed (kept 2026-09-04-era value 9c099f56); logged to health issue #130. First off-spec day (on-spec 2026-12-09)."
+    note: "2026-12-11 UNREACHABLE / OFF-SPEC (GUARD #62/#79), 2nd consecutive off-spec day: 303->200, content-type on-spec (application/xml;notice=object;charset=UTF-8) but body only 5,649 B (reduced EXPRESSION-level notice, SAMEAS oj L_202401620.ENG) vs verified byte-stable object notice ~561 KB (561,243-561,455 B). Identical 5,649 B on initial fetch and one retry -> Cellar still serving a reduced notice, not a legal change. Per guard, NOT hashed (kept 2026-09-04-era value 9c099f56); logged to health issue #130. On-spec 2026-12-09; off-spec -10, -11."
   T1-05:
-    last_seen_hash: "sha256:4c1c87b4834d701e7f878c0722c198fe9f4903d38d26ff75ce56ed266a26068a"
-    last_seen_at: 2026-12-10T15:03:16Z
-    note: "2026-12-10 normalized hash IDENTICAL to 12-09 (4c1c87b4) -> no change. Iwt still Huidige stap 'Tweede Kamer' (submitted 20 Nov 2026, tracked #82); no new milestone. No issue."
+    last_seen_hash: "sha256:60e6cb21c38b1a7eb407280de60f4af14dadfaed77555a3f096eacb24944eb06"
+    last_seen_at: 2026-12-11T15:04:37Z
+    note: "2026-12-11 content VERIFIED unchanged. Iwt still 'Huidige stap: Tweede Kamer' (submitted 20 Nov 2026, tracked #82); Raad van State advice step shown as Afgeronde stap (completed before TK submission); no new milestone. Normalized hash differs from 12-10 (page noise) -> re-baselined, no issue."
   T1-06:
-    last_seen_hash: "sha256:d8361da380bea088d65808acceac4110b5cdfd188811d1418c9279347303d78f"
-    last_seen_at: 2026-12-10T15:03:16Z
-    note: "2026-12-10 normalized hash IDENTICAL to 12-09 (d8361da3) -> no change. Cash-limit dossier 36.228; newest dated activity still 10 maart 2026; bill long-adopted (EK 10 juni 2025). No issue."
+    last_seen_hash: "sha256:278f442430a4685652b20c0c9b5d8af1148906f1970f89dc10f70f5fb6eee0aa"
+    last_seen_at: 2026-12-11T15:04:37Z
+    note: "2026-12-11 content VERIFIED unchanged. Cash-limit dossier 36.228; newest dated activity still 10 maart 2026 ('voor kennisgeving aangenomen door EK-commissie Financien'); bill long-adopted (TK 24 sep 2024, EK 10 juni 2025). No new activity. Normalized hash differs from 12-10 (page noise) -> re-baselined, no issue."
   T1-07:
-    last_seen_hash: "sha256:d1ddd5ac7439c6e7640735d9ba710ba19c0a4cea1180c3e92bd6ef181c101a34"
-    last_seen_at: 2026-12-10T15:03:16Z
-    note: "unstable normalized hash (rotating published-reactions block not stripped); diffs are false positives — see #88. 2026-12-10: hash differs from 12-09 but consultation still Gesloten / 'Resultaat gepubliceerd', 0 Raad van State / 0 Tweede Kamer / 0 Kamerstuk markers. Re-baselined, no issue."
+    last_seen_hash: "sha256:e514e9bd773d48b90b33fc80c19da9c557a16868454c973cd8473d127cc2b482"
+    last_seen_at: 2026-12-11T15:04:37Z
+    note: "unstable normalized hash (rotating published-reactions block not stripped); diffs are false positives — see #88. 2026-12-11: consultation still Gesloten / 'Resultaat gepubliceerd', 45 reactions, 0 Raad van State / 0 Tweede Kamer / 0 Kamerstuk markers. Re-baselined, no issue."
   T1-08:
-    last_seen_hash: "sha256:003be282de05289872ed9ccaaccbad50a63f4ccf325e33bb2a805a7d6cd26b2d"
-    last_seen_at: 2026-12-10T15:03:16Z
-    note: "curl 403/Akamai 'Access Denied' (478 B) -> fetched via fetch_blocked_doc.py curl-impersonate tier (real page, 257,174 B, title 'AMLA | De Nederlandsche Bank'). 2026-12-10 normalized hash differs from 12-09 but content substantively same: AMLR(x7)/AMLD6(x3)/AMLA(x21)/Single Rule Book(x4), '10 juli 2027' present, no november/december-2026 dated news. Known DNB churn tracked in open #103; re-baselined, no issue."
+    last_seen_hash: "sha256:b9ee4200eaeb2ebfe9d69b8d8d5b08d5c452cb228aae7dc82028d41587fb22c1"
+    last_seen_at: 2026-12-11T15:04:37Z
+    note: "curl 403/Akamai 'Access Denied' (478 B) -> fetched via fetch_blocked_doc.py curl-impersonate tier (real page, 257,948 B, title 'AMLA | De Nederlandsche Bank'). 2026-12-11 content VERIFIED substantively same: AMLR(x7)/AMLD6(x3)/AMLA(x21)/Single Rule Book(x4), '10 juli 2027' present, no november/december-2026 dated news. Known DNB churn tracked in open #103; re-baselined, no issue."
   T1-09:
-    last_seen_hash: "sha256:731ce194b85f422f46a4341af1c50e3815acd2e8f3d913769e7f6b8498e36db5"
-    last_seen_at: 2026-12-10T15:03:16Z
-    note: "2026-12-10 normalized hash IDENTICAL to 12-09 (731ce194) -> no new Kamervraag; still 17 items, top item ah-1282684 30 Nov 2026 (Patijn/Van der Lee, #128). No issue."
+    last_seen_hash: "sha256:403a56d49f37737eba3936ae956a614a2e1e11c6b058d9f2b85561b8af3027d8"
+    last_seen_at: 2026-12-11T15:04:37Z
+    note: "2026-12-11 content VERIFIED unchanged. Still 17 items; top item ah-1282684 (Patijn/Van der Lee, Nederlandse standpunt, 30 Nov 2026, #128); items below unchanged (ah-1281744 Brekelmans/Kisteman; ah-tk-20262027-556 Flach UBO-register; etc). No new Kamervraag. Normalized RSS hash rotates -> re-baselined, no issue."
   T2-01:
-    last_seen_hash: "sha256:a6701e66f38ef3031705982c9f61d72e88d2decaa40e6f91aa8188e5f1e9aa08"
-    last_seen_at: 2026-12-10T15:03:16Z
-    note: "unstable normalized hash (month-archive dropdown + rotating 'Recent Posts' sidebar not stripped); diffs are false positives — see #84. 2026-12-10 normalized hash IDENTICAL to 12-09 (a6701e66) -> no change, no new AML-package post. No issue."
+    last_seen_hash: "sha256:d6a0ccd5881e0847cc2c9c729f8e6aea6fbef7b78303e408c8b84ba371d8e524"
+    last_seen_at: 2026-12-11T15:04:37Z
+    note: "unstable normalized hash (month-archive dropdown + rotating 'Recent Posts' sidebar not stripped); diffs are false positives — see #84. 2026-12-11 page OK (title 'A&O Shearman | FinReg | Package of EU Anti-Money Laundering Legislation Published'); AMLA x2, no new AML-package post. Re-baselined, no issue."
   T2-02:
-    last_seen_hash: "sha256:79679b48896d287aeaa6dba4ce36f23006d623f5ef03f094bd9fba3863a74d42"
-    last_seen_at: 2026-12-10T15:03:16Z
-    note: "unstable normalized hash (KPMG promo/insights carousel rotates); diffs are false positives — see #89. 2026-12-10 page loaded OK (HTTP 200, title 'KPMG AMLA Office', not a challenge); hash differs from 12-09 but no new AML-package substance (standing advisory page; AMLR x2 / RTS x1 / Level 2 x0 static; 0 Nov/Dec-2026 dated item). Re-baselined, no issue."
+    last_seen_hash: "sha256:e7939e290344d5d91f318722a55f2df4d0c9037e7d206c4d3b89e07d2899936c"
+    last_seen_at: 2026-12-11T15:04:37Z
+    note: "unstable normalized hash (KPMG promo/insights carousel rotates); diffs are false positives — see #89. 2026-12-11 page loaded OK (HTTP 200, title 'KPMG AMLA Office', not a challenge); standing advisory page, AMLR x2 / RTS x3 / Level 2 x0, 0 Nov/Dec-2026 dated item -> no new AML-package substance. Re-baselined, no issue."
   T2-03:
     last_seen_hash: "sha256:58c5dd0329bb3fd625623841902cad9d471e3f74bf477c7290ba600128d0a953"
-    last_seen_at: 2026-12-10T15:03:16Z
-    note: "hash basis = sha256 of sorted newline-joined sitemap <loc> matching witwas|aml|ubo|wwft (6 entries post-2026-10-09 restructure; see #95, #108). 2026-12-10 hash IDENTICAL to 12-09 (58c5dd03) — no new /nieuws-en-verhalen/ or /position-papers-en-consultaties/ article. No issue."
+    last_seen_at: 2026-12-11T15:04:37Z
+    note: "hash basis = sha256 of sorted newline-joined sitemap <loc> matching witwas|aml|ubo|wwft (6 entries post-2026-10-09 restructure; see #95, #108). 2026-12-11 hash IDENTICAL to 12-10 (58c5dd03) — same 6 entries, no new /nieuws-en-verhalen/ or /position-papers-en-consultaties/ article. No issue."
   T2-04:
-    last_seen_hash: "sha256:38fd759bd31896e76792d47b0b9bb318a11dca9941629b3256897e4d51b6c50a"
-    last_seen_at: 2026-12-10T15:03:16Z
-    note: "RSS feed hash rotates with the 50-item Commission presscorner window. 2026-12-10: 50 items, 0 genuine package-keyword matches (no AMLR/AMLA/AMLD6/anti-money laundering/single rulebook/whole-word RTS token in any title/description; top item = 'Daily News 10/12/2026', Séjourné European Product Act, Albuquerque VC speech). Not a hit, re-baselined."
+    last_seen_hash: "sha256:cb4cdb637790e82248fc9ef6b34da80d30eac15cc2de05ee096848c9ce48b3fc"
+    last_seen_at: 2026-12-11T15:04:37Z
+    note: "RSS feed hash rotates with the 50-item Commission presscorner window. 2026-12-11: 50 items, 0 genuine package-keyword matches (no AMLR/AMLA/AMLD6/anti-money laundering/single rulebook/whole-word RTS token in any title/description; top item = 'Daily News 11/12/2026'). Not a hit, re-baselined."
