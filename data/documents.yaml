@@ -303,6 +303,24 @@ documents:
       (sources/amla/RTS-nonfin-risk-profile-art40-2_annex-data-points_2026-07-13.pdf). Extract:
       extracts/amla/RTS-nonfin-risk-profile-art40-2_consultation-paper.md.
 
+  - id: AMLA-GL-RISK-FACTORS
+    title: "Consultation paper — draft Guidelines on risk factors (Arts 20(3), 32(1), 34(5), 37(3), 40(2), 42(2), 69(5) AMLR)"
+    body: AMLA
+    date: 2026-12-18
+    limite: false
+    legal_basis: Arts 20(3), 32(1), 34(5), 37(3), 40(2), 42(2) & 69(5) AMLR (Reg (EU) 2024/1624)
+    url: https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-risk-factors_en
+    local: sources/amla/GL-risk-factors-art20-69_consultation-paper_2026-12-18.pdf
+    notes: >-
+      Most recently opened consultation. 18 Dec 2026 – 19 Mar 2027 (open); public hearing 5 Feb 2027. A single
+      Level-3 instrument consolidating SEVEN AMLR mandates (Arts 20(3)/32(1)/34(5)/37(3)/40(2)/42(2)/69(5)) plus a
+      dedicated NPO section; replaces the legacy EBA ML/TF risk-factor guidelines on application. SCOPE: "Art
+      40(2)" here is Art 40(2) of the AMLR (CASP self-hosted wallets) — NOT Art 40(2) AMLD6 (the non-financial
+      risk-profile RTS, AMLA-RTS-NONFIN-RISK-ART40) — keep apart. Football agents/clubs (Art 3(3)(n)/(o) AMLR)
+      apply from 10 Jul 2029. Extract: extracts/amla/GL-risk-factors-art20-69_consultation-paper.md (operative
+      framework + guideline structure verbatim; exhaustive risk-factor/indicator catalogues elided to PDF page
+      pointers).
+
   - id: AMLA-ITS-SUPCOOP-ART15-FINAL
     title: "Final report — draft ITS on cooperation within the AML/CFT supervisory system for the purposes of direct supervision (Art 15(3) AMLAR)"
     body: AMLA
