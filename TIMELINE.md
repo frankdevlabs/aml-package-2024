@@ -77,6 +77,7 @@ each year. Forward-looking dates are AMLA/government **targets**, not completed 
 | 2026-09-20 | Reporting-format ITS (Art 69(3) AMLR) consultation closes |
 | 2026-09-27 | Non-financial-sector risk-profile RTS consultation closes |
 | 2026-10-06 | Cross-border FIU information-exchange RTS (Art 31(3) AMLD6) consultation closes |
+| 2026-11-30 | NL government answer **ah-1282684** (Patijn/Van der Lee) confirms the **AML package applies "onverkort" to "EU Inc."** (28th regime); restates Wwft → AMLR + Iwt (10 Jul 2027) and the Iwt domicilieverlener registration duty | [`docs/netherlands.md`](docs/netherlands.md) |
 | 2026-H2 | AMLA/EDPB stakeholder event on the information-sharing-partnerships joint Guidelines (Art 75 AMLR) |
 | 2026-09-30 | Group-wide RTS final draft to the Commission |
 | 2027-H1 | AMLA/EDPB **public consultation** on the information-sharing-partnerships joint Guidelines (Art 75 AMLR) |

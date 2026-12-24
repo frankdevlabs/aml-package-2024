@@ -392,3 +392,18 @@ documents:
     tweede_kamer: https://www.tweedekamer.nl/kamerstukken/wetsvoorstellen/detail?cfg=wetsvoorsteldetails&qry=wetsvoorstel:36228
     notes: >-
       €3,000 cash-payment ban for goods in force 1 Jan 2026 (Staatsblad 2025, 362). See docs/netherlands.md §b.
+
+  - id: NL-AH-1282684
+    title: "Aanhangsel ah-1282684 — antwoord Kamervragen Patijn/Van der Lee over Nederlands standpunt 'Europe Inc.'"
+    body: Netherlands
+    date: 2026-11-30
+    limite: false
+    hosted_file: sources/nl/NL-AH-1282684_kamervragen-antwoord-eu-inc_2026-11-30.pdf
+    url: https://zoek.officielebekendmakingen.nl/ah-1282684.html
+    notes: >-
+      Answer by Minister Vijlbrief (SZW), co-signed by the staatssecretaris van Justitie en Veiligheid, received
+      30 Nov 2026 (Kamervragen 2026Z24288), on the EU Inc. / 28th-regime corporate legal form. Confirms the
+      Council compromise (23 Oct 2026) explicitly provides that the European AML package "onverkort van toepassing
+      blijft" (remains fully applicable); restates Wwft → AMLR + Iwt from 10 Jul 2027 and the Iwt registration
+      obligation for domicilieverleners. Package-adjacent scope confirmation, not a Level-2/transposition
+      milestone. See docs/netherlands.md §e.
