@@ -65,6 +65,7 @@ each year. Forward-looking dates are AMLA/government **targets**, not completed 
 | 2026-07-22 | AMLA publishes **FAQ on the reporting package for identifying provisionally eligible entities** — operational Q&A supporting the **direct-supervision eligibility-reporting** (Art 12(7) AMLAR selection) data collections organised at national level; compiles queries from national financial supervisors; delivers the FAQ promised at the 10 Jun 2026 eligibility webinar. Guidance, not a new RTS/ITS/GL | [AMLA](https://www.amla.europa.eu/news-media/news-articles/frequently-asked-questions-reporting-package-identifying-provisionally-eligible-entities_en) · [pipeline](docs/amla-pipeline.md) |
 | 2026-08-04 | **EBA publishes draft reporting framework for the 2027 eligibility data collection** — **release 4.4** public working draft of the data model & taxonomy supporting AMLA's collection of data on entities **eligible for direct supervision** (Art 12(7) AMLAR); confirms provisional-eligibility status against the **31 Dec 2026** reference date. Preparation only; EBA feedback form closes 24 Aug 2026. The v4.4 follow-up to the v4.3 taxonomy (20 Jul 2026) | [pipeline](docs/amla-pipeline.md) · [AMLA](https://www.amla.europa.eu/news-media/news-articles/eba-publishes-draft-reporting-framework-2027-eligibility-data-collection_en) |
 | 2026-08-06 | AMLA **launches survey on Central Contact Points** — invites **EMIs** and **PSPs** (plus a separate survey for competent authorities) to give feedback on the current **CCP** framework (Art 45(9) AMLD; Delegated Regulation (EU) 2018/1108); informs preparatory work on future Level-2 CCP standards. Operational survey, not a new RTS/ITS/GL consultation; closes 15 Sep 2026 | [pipeline](docs/amla-pipeline.md) · [AMLA](https://www.amla.europa.eu/news-media/news-articles/amla-launches-survey-central-contact-points_en) |
+| 2026-12-18 | AMLA opens consultation — draft **Guidelines on risk factors and suspicious indicators** (open to 19 Mar 2027; hearing 5 Feb 2027), a single Level-3 instrument consolidating **seven AMLR mandates** (Arts 20(3)/32(1)/34(5)/37(3)/40(2)/42(2)/69(5) AMLR) + NPO section; replaces the legacy EBA risk-factor guidelines on application | [pipeline](docs/amla-pipeline.md) · [extract](extracts/amla/GL-risk-factors-art20-69_consultation-paper.md#guideline-1) |
 
 ## Forward look (targets — not yet occurred)
 
@@ -77,6 +78,8 @@ each year. Forward-looking dates are AMLA/government **targets**, not completed 
 | 2026-09-20 | Reporting-format ITS (Art 69(3) AMLR) consultation closes |
 | 2026-09-27 | Non-financial-sector risk-profile RTS consultation closes |
 | 2026-10-06 | Cross-border FIU information-exchange RTS (Art 31(3) AMLD6) consultation closes |
+| 2027-02-05 | Public hearing on the risk-factors Guidelines (7 AMLR mandates) |
+| 2027-03-19 | Risk-factors Guidelines consultation closes |
 | 2026-H2 | AMLA/EDPB stakeholder event on the information-sharing-partnerships joint Guidelines (Art 75 AMLR) |
 | 2026-09-30 | Group-wide RTS final draft to the Commission |
 | 2027-H1 | AMLA/EDPB **public consultation** on the information-sharing-partnerships joint Guidelines (Art 75 AMLR) |

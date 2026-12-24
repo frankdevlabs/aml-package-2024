@@ -38,7 +38,8 @@ see [triage #41](triage/2026-07-08-issue-41.md)). Operative drafts transcribed u
 | 7 | [Ongoing monitoring of a business relationship](../extracts/amla/GL-ongoing-monitoring-art26-5_consultation-paper.md#sec-2) | Art 26(5) AMLR | Guidelines | 3 Jun 2026 | 3 Sep 2026 | **Open** (public hearing concluded 2 Jul 2026) | — |
 | 8 | [Format for reporting suspicions & providing transaction records](../extracts/amla/ITS-reporting-format-art69-3_consultation-paper.md#article-1) | Art 69(3) AMLR | ITS | 2 Jul 2026 | 20 Sep 2026 | **Open** (public hearing 9 Sep 2026) | — |
 | 9 | [Cross-border information exchange between FIUs](../extracts/amla/RTS-fiu-cross-border-art31-3_consultation-paper.md#article-1) | Art 31(3) AMLD6 | RTS | 6 Jul 2026 | 6 Oct 2026 | **Open** | — |
-| 10 | [Inherent & residual risk profile — non-financial sector](../extracts/amla/RTS-nonfin-risk-profile-art40-2_consultation-paper.md#article-2) | Art 40(2) AMLD6 | RTS | 13 Jul 2026 | 27 Sep 2026 | **Open** (newest; hearing 10 Sep 2026) | — |
+| 10 | [Inherent & residual risk profile — non-financial sector](../extracts/amla/RTS-nonfin-risk-profile-art40-2_consultation-paper.md#article-2) | Art 40(2) AMLD6 | RTS | 13 Jul 2026 | 27 Sep 2026 | **Open** (hearing 10 Sep 2026) | — |
+| 11 | [Risk factors & suspicious-activity indicators (7 AMLR mandates)](../extracts/amla/GL-risk-factors-art20-69_consultation-paper.md#guideline-1) | Arts 20(3), 32(1), 34(5), 37(3), 40(2), 42(2) & 69(5) AMLR | Guidelines | 18 Dec 2026 | 19 Mar 2027 | **Open** (newest; hearing 5 Feb 2027) | — |
 
 Items 8–9 opened early July 2026 (confirmed on the consultations hub, 8 Jul 2026) and item 10 on 13 Jul 2026;
 consultation papers registered and transcribed under [`extracts/amla/`](../extracts/amla/). NB: the Art 69(3)
@@ -55,6 +56,7 @@ Direct links to the consultation pages:
 - Reporting-format ITS (Art 69(3) AMLR): https://www.amla.europa.eu/policy/public-consultations/consultation-draft-its-format-reporting-suspicions-and-providing-transaction-records_en
 - Cross-border FIU exchange RTS (Art 31(3) AMLD6): https://www.amla.europa.eu/policy/public-consultations/consultation-draft-rts-cross-border-information-exchange-between-financial-intelligence-units_en
 - Inherent & residual risk profile — non-financial sector (Art 40(2) AMLD6): https://www.amla.europa.eu/policy/public-consultations/consultation-draft-rts-assessment-inherent-and-residual-risk-profile-obliged-entities-non-financial_en
+- Risk factors & suspicious-activity indicators (Arts 20(3)/32(1)/34(5)/37(3)/40(2)/42(2)/69(5) AMLR): https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-risk-factors_en
 
 ## Additional index-listed instruments (regulatory-instruments tracker, not on the consultations hub)
 
@@ -226,6 +228,23 @@ the *templates* (XBR/XBD, request/response) transmitted over FIU.net.
   on future Level-2 CCP standards under the new package. An **operational survey**, not a new RTS/ITS/GL
   consultation; closes **15 September 2026** — no entry in the consultation-status table above.
   — https://www.amla.europa.eu/news-media/news-articles/amla-launches-survey-central-contact-points_en
+- **New consultation — draft Guidelines on risk factors (seven AMLR mandates) — 18 December 2026 (item 11).** AMLA
+  opened a public consultation (18 Dec 2026 – **19 Mar 2027**, 23:59 CET; public hearing **5 Feb 2027**) on draft
+  **Guidelines on risk factors and suspicious indicators** — a single Level-3 instrument consolidating **seven
+  mandates under the AMLR (Reg (EU) 2024/1624)**: **Art 20(3)** (risk variables/factors for CDD), **Art 42(2)**
+  (PEP close-associate criteria and category-of-risk), **Art 37(3)** (CASP correspondent-respondent assessment and
+  unlicensed-respondent action), **Art 40(2)** (CASP self-hosted-address identification/verification), **Art
+  32(1)** (risks/trends/methods for geographic areas outside the Union + EDD), **Art 34(5)** (establishing whether
+  a customer holds total assets ≥ EUR 50 000 000) and **Art 69(5)** (indicators of suspicious activity or
+  behaviour), plus a dedicated section on **NPO** risks. On application the Guidelines **replace the legacy EBA
+  ML/TF risk-factor guidelines** (Art 54(5) AMLAR); football agents/clubs (Art 3(3)(n)/(o) AMLR) apply from **10
+  Jul 2029**. **Scope caution:** the "Art 40(2)" mandate here is of the **AMLR** (CASP self-hosted wallets) — not
+  Art 40(2) **AMLD6**, the separate [non-financial risk-profile RTS](../extracts/amla/RTS-nonfin-risk-profile-art40-2_consultation-paper.md#article-2)
+  (item 10). Consultation paper registered and transcribed:
+  [`GL-risk-factors-art20-69_consultation-paper.md`](../extracts/amla/GL-risk-factors-art20-69_consultation-paper.md#guideline-1)
+  (operative framework + guideline structure verbatim; the ~115-page exhaustive risk-factor/indicator catalogues
+  elided to page pointers into the committed PDF). — [register](../sources/README.md) · [triage #131](triage/2026-12-21-issue-131.md)
+  · https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-risk-factors_en
 
 ## Next benchmark
 
