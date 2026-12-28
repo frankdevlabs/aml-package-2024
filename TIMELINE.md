@@ -75,18 +75,22 @@ each year. Forward-looking dates are AMLA/government **targets**, not completed 
 | 2026-09-25 | **NL Kamervragen answer** (Aanhangsel II 2026/27 nr. 117; min. Van Weel mede namens Financiën) on crypto payments for online CSAM confirms, in the crypto/CASP context, that AMLD6+AMLR implementation is ongoing, that the **AMLR creates a new legal basis for information-sharing between gatekeepers from 10 Jul 2027** (currently absent), and situates **AMLA's crypto-priority role, JATs and FIU coordination** plus CASP supervision under MiCAR + the TFR travel rule (AFM) | [`docs/netherlands.md`](docs/netherlands.md) · [register](sources/README.md) |
 | 2026-10-07 | AMLA opens consultation on **draft RTS — AML/CFT central database** (Art 11(6) AMLAR; 7 Oct – 3 Nov 2026, consulted via a **public hearing on 3 Nov 2026**) — specifies the supervisory information transmitted to the central AML/CFT database and the procedures/formats/timelines; supervisors feed data on themselves, on obliged entities (risk profile/data points drawn from the Art 40(2) AMLD6 RTS — no new reporting burden on obliged entities) and on sanctions/authorisations. Hub count now **11** | [pipeline](docs/amla-pipeline.md) · [extract](extracts/amla/RTS-central-database-art11-6_consultation-paper.md) · [triage #106](docs/triage/2026-10-07-issue-106.md) |
 | 2026-11-05 | NL **Kamervragen-antwoord** (Aanhangsel 556, 2026Z21934): minister Heinen confirms **DFEI** (BEH + BTWwft merged, per 1 Jan 2026) is the **UBO-register enforcer**; warning-letter-first, risk-based enforcement, no pause; UBO-determination **handleiding** (DFEI/KvK/JenV) in preparation; reaffirms "lastenluw" implementation of the new EU UBO rules | [`docs/netherlands.md`](docs/netherlands.md) · [register](sources/README.md) · [triage #111](docs/triage/2026-11-05-issue-111.md) |
+| 2026-11-09 | **Regulatory-instruments tracker** — four further draft RTS move to **Final report published** (flip detected this run): **CDD RTS** (Art 28(1) AMLR), **business-relationships RTS** (Art 19(9) AMLR), **group-wide RTS** (Arts 16(4)/17(3) AMLR) and **Home-Host supervisory-cooperation RTS** (Art 46(4) AMLD6); completes the first-wave RTS pipeline (reflecting the 10 Jul / 30 Sep submission targets). Status confirmed only — final-report PDFs pending retrieval; operative text not asserted | [pipeline](docs/amla-pipeline.md) · [triage #113](docs/triage/2026-11-09-issue-113.md) |
 
 ## Forward look (targets — not yet occurred)
 
 | Date | Expected event |
 |---|---|
 | 2026-07-10 | AMLA submits first-wave final draft RTS (CDD, business relationships, pecuniary sanctions) to the Commission |
+| 2026-07-10 | AMLA submits first-wave final draft RTS (CDD, business relationships, pecuniary sanctions) to the Commission — *all three now "Final report published" on the regulatory-instruments tracker (pecuniary sanctions 8 Jul; CDD + business relationships flip detected 9 Nov 2026)* |
+| 2026-09-03 | Ongoing-monitoring guidelines consultation closes |
+| 2026-09-09 | Public hearing on the reporting-format ITS (Art 69(3) AMLR) |
 | 2026-09-10 | Public hearing on the non-financial-sector risk-profile RTS (Art 40(2) AMLD6) |
 | 2026-09-27 | Non-financial-sector risk-profile RTS consultation closes |
 | 2026-10-06 | Cross-border FIU information-exchange RTS (Art 31(3) AMLD6) consultation closes |
 | 2026-11-03 | AML/CFT central-database RTS (Art 11(6) AMLAR) consultation closes; AMLA public hearing (14:00–16:00 CET) |
 | 2026-H2 | AMLA/EDPB stakeholder event on the information-sharing-partnerships joint Guidelines (Art 75 AMLR) |
-| 2026-09-30 | Group-wide RTS final draft to the Commission |
+| 2026-09-30 | Group-wide RTS final draft to the Commission — *now "Final report published" on the regulatory-instruments tracker (flip detected 9 Nov 2026)* |
 | 2027-H1 | AMLA/EDPB **public consultation** on the information-sharing-partnerships joint Guidelines (Art 75 AMLR) |
 | 2026-Q4 | Final BWRA guidelines expected |
 | 2027 | AMLA selects ~40 high-risk groups for direct supervision |
