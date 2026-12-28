@@ -20,4 +20,6 @@ exclude = [
   "^https://www\\.loyensloeff\\.com",                # bot-blocks automated clients
   "^https://open\\.overheid\\.nl",                   # NL government document host; intermittent TLS failures for CI (sibling repos already exclude it)
   "^https://finnius\\.com",                          # law-firm blog; WAF rejects HEAD (415)
+  "^https://www\\.amla\\.europa\\.eu/policy/regulatory-instruments_en",  # retired by AMLA (HTTP 410, Dec 2026); only cited in historical docs/triage/ plans. Successor: single-rulebook-tracker_en
+  "^https://web\\.archive\\.org",                    # rate-limits CI
 ]

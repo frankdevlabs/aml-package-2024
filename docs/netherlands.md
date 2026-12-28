@@ -105,7 +105,7 @@ more" test with risk-based supervision. See the [UBO provision](provisions/ubo-t
 - DNB represents the Dutch Wwft supervisors on the AMLA General Board (supervisory composition). DNB notes
   AMLA's risk-based approach may diverge from existing DNB Q&As/Good Practices Wwft and the NVB Risk-Based
   Industry Baselines ([Deloitte analysis](https://www.deloitte.com/nl/nl/services/consulting-financial/perspectives/amla-and-amlr-a-blessing-or-curse-for-dutch-financial-institutions.html)).
-- The NVB filed a position paper on UBO/CDD: https://www.nvb.nl/media/5168/nvb-aml-ubo-position-paper.pdf
+- The NVB filed a position paper on the UBO provisions of the AMLR proposal (pre-adoption, archived copy): https://web.archive.org/web/20220520111951/https://www.nvb.nl/api/v1/domainapi/DownloadLocalFile?file=/media/5168/nvb-aml-ubo-position-paper.pdf
 - **Kamervragen crypto/CSAM (25 Sep 2026):** answering questions by leden Inge van Dijk and Van den Brink on
   FIU-Nederland's finding of rising crypto payments for online child sexual abuse material, min. Van Weel
   (Justitie en Veiligheid), mede namens Financiën, situates the AML package in the crypto/CASP context
