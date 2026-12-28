@@ -44,6 +44,7 @@ see [triage #41](triage/2026-07-08-issue-41.md)). Operative drafts transcribed u
 | 12 | [Functioning of AML/CFT supervisory colleges — non-financial sector](../extracts/amla/RTS-supervisory-colleges-nonfin-art50-13_consultation-paper.md#article-1) | Art 50(13) AMLD6 | RTS | 23 Nov 2026 | 23 Dec 2026 | **Open** (newest; opened 23 Nov 2026; hearing 14 Dec 2026) | — |
 | 11 | [Base amount for imposing pecuniary sanctions](../extracts/amla/GL-pecuniary-sanctions-base-amount-art53-11_consultation-paper.md#sec-3) | Art 53(11) AMLD6 | Guidelines | 25 Nov 2026 | 25 Feb 2027 | **Open** (newest; hearing 12 Jan 2027) | — |
 | 11 | [Outsourcing, reliance on CDD & other third-party arrangements](../extracts/amla/GL-outsourcing-reliance-art18-8_consultation-paper.md#sec-4) | Arts 18(8) & 50 AMLR; Art 54 AMLAR | Guidelines | 26 Nov 2026 | 26 Feb 2027 | **Open** (newest; hearing 10 Feb 2027) | — |
+| 11 | [Risk factors & suspicious-activity indicators (7 AMLR mandates)](../extracts/amla/GL-risk-factors-art20-69_consultation-paper.md#guideline-1) | Arts 20(3), 32(1), 34(5), 37(3), 40(2), 42(2) & 69(5) AMLR | Guidelines | 18 Dec 2026 | 19 Mar 2027 | **Open** (newest; hearing 5 Feb 2027) | — |
 
 Items 8–9 opened early July 2026 (confirmed on the consultations hub, 8 Jul 2026) and item 10 on 13 Jul 2026;
 consultation papers registered and transcribed under [`extracts/amla/`](../extracts/amla/). NB: the Art 69(3)
@@ -71,6 +72,7 @@ Direct links to the consultation pages:
 - Supervisory colleges — financial sector (Art 49(14) AMLD6): https://www.amla.europa.eu/policy/public-consultations/consultation-draft-rts-conditions-functioning-amlcft-supervisory-colleges-financial-sector_en
 - Supervisory colleges — non-financial sector (Art 50(13) AMLD6): https://www.amla.europa.eu/policy/public-consultations/consultation-draft-rts-conditions-functioning-amlcft-supervisory-colleges-non-financial-sector_en
 - Outsourcing, reliance on CDD & other third-party arrangements (Arts 18(8)/50 AMLR; Art 54 AMLAR): https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-reliance-outsourcing-and-third-party-arrangements_en
+- Risk factors & suspicious-activity indicators (Arts 20(3)/32(1)/34(5)/37(3)/40(2)/42(2)/69(5) AMLR): https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-risk-factors_en
 
 ## Additional index-listed instruments (regulatory-instruments tracker, not on the consultations hub)
 
@@ -359,6 +361,23 @@ the *templates* (XBR/XBD, request/response) transmitted over FIU.net.
   **Art 3(3)(n)–(o) AMLR** (to which they apply from **10 July 2029**). Operative text transcribed as
   [`GL-outsourcing-reliance-art18-8_consultation-paper.md`](../extracts/amla/GL-outsourcing-reliance-art18-8_consultation-paper.md).
   — [register](../sources/README.md) · [triage #125](triage/2026-11-26-issue-125.md) · https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-reliance-outsourcing-and-third-party-arrangements_en
+- **New consultation — draft Guidelines on risk factors (seven AMLR mandates) — 18 December 2026 (item 11).** AMLA
+  opened a public consultation (18 Dec 2026 – **19 Mar 2027**, 23:59 CET; public hearing **5 Feb 2027**) on draft
+  **Guidelines on risk factors and suspicious indicators** — a single Level-3 instrument consolidating **seven
+  mandates under the AMLR (Reg (EU) 2024/1624)**: **Art 20(3)** (risk variables/factors for CDD), **Art 42(2)**
+  (PEP close-associate criteria and category-of-risk), **Art 37(3)** (CASP correspondent-respondent assessment and
+  unlicensed-respondent action), **Art 40(2)** (CASP self-hosted-address identification/verification), **Art
+  32(1)** (risks/trends/methods for geographic areas outside the Union + EDD), **Art 34(5)** (establishing whether
+  a customer holds total assets ≥ EUR 50 000 000) and **Art 69(5)** (indicators of suspicious activity or
+  behaviour), plus a dedicated section on **NPO** risks. On application the Guidelines **replace the legacy EBA
+  ML/TF risk-factor guidelines** (Art 54(5) AMLAR); football agents/clubs (Art 3(3)(n)/(o) AMLR) apply from **10
+  Jul 2029**. **Scope caution:** the "Art 40(2)" mandate here is of the **AMLR** (CASP self-hosted wallets) — not
+  Art 40(2) **AMLD6**, the separate [non-financial risk-profile RTS](../extracts/amla/RTS-nonfin-risk-profile-art40-2_consultation-paper.md#article-2)
+  (item 10). Consultation paper registered and transcribed:
+  [`GL-risk-factors-art20-69_consultation-paper.md`](../extracts/amla/GL-risk-factors-art20-69_consultation-paper.md#guideline-1)
+  (operative framework + guideline structure verbatim; the ~115-page exhaustive risk-factor/indicator catalogues
+  elided to page pointers into the committed PDF). — [register](../sources/README.md) · [triage #131](triage/2026-12-21-issue-131.md)
+  · https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-risk-factors_en
 
 ## Next benchmark
 
