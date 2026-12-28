@@ -15,8 +15,8 @@ Sharper contested points are summarised in [`fault-lines.md`](fault-lines.md).
 - **Loyens & Loeff** — UBO threshold "25% or more" in the Dutch context.
 
 ## Industry (Netherlands)
-- **Nederlandse Vereniging van Banken (NVB)** — position paper on the UBO/CDD provisions
-  (https://www.nvb.nl/media/5168/nvb-aml-ubo-position-paper.pdf); maintains the Risk-Based Industry Baselines.
+- **Nederlandse Vereniging van Banken (NVB)** — position paper on the UBO provisions of the AMLR **proposal** (archived copy; pre-adoption)
+  (https://web.archive.org/web/20220520111951/https://www.nvb.nl/api/v1/domainapi/DownloadLocalFile?file=/media/5168/nvb-aml-ubo-position-paper.pdf); maintains the Risk-Based Industry Baselines.
 
 ## AMLA consultations — stakeholder engagement
 AMLA's public hearings drew large participation: **1600+** stakeholders at the first hearing (24 Mar 2026,
