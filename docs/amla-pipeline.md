@@ -42,6 +42,7 @@ see [triage #41](triage/2026-07-08-issue-41.md)). Operative drafts transcribed u
 | 11 | [AML/CFT central database](../extracts/amla/RTS-central-database-art11-6_consultation-paper.md#article-1) | Art 11(6) AMLAR | RTS | 7 Oct 2026 | 3 Nov 2026 | **Open** (newest; consulted via public hearing 3 Nov 2026) | — |
 | 11 | [Functioning of AML/CFT supervisory colleges — financial sector](../extracts/amla/RTS-supervisory-colleges-fin-art49-14_consultation-paper.md#article-1) | Art 49(14) AMLD6 | RTS | 23 Nov 2026 | 23 Dec 2026 | **Open** (newest; opened 23 Nov 2026; hearing 14 Dec 2026) | — |
 | 12 | [Functioning of AML/CFT supervisory colleges — non-financial sector](../extracts/amla/RTS-supervisory-colleges-nonfin-art50-13_consultation-paper.md#article-1) | Art 50(13) AMLD6 | RTS | 23 Nov 2026 | 23 Dec 2026 | **Open** (newest; opened 23 Nov 2026; hearing 14 Dec 2026) | — |
+| 11 | [Base amount for imposing pecuniary sanctions](../extracts/amla/GL-pecuniary-sanctions-base-amount-art53-11_consultation-paper.md#sec-3) | Art 53(11) AMLD6 | Guidelines | 25 Nov 2026 | 25 Feb 2027 | **Open** (newest; hearing 12 Jan 2027) | — |
 
 Items 8–9 opened early July 2026 (confirmed on the consultations hub, 8 Jul 2026) and item 10 on 13 Jul 2026;
 consultation papers registered and transcribed under [`extracts/amla/`](../extracts/amla/). NB: the Art 69(3)
@@ -313,6 +314,23 @@ the *templates* (XBR/XBD, request/response) transmitted over FIU.net.
   ([fin](../extracts/amla/RTS-supervisory-colleges-fin-art49-14_consultation-paper.md#article-1) ·
   [non-fin](../extracts/amla/RTS-supervisory-colleges-nonfin-art50-13_consultation-paper.md#article-1)).
   — [register](../sources/README.md) · [triage #117](triage/2026-11-23-issue-117.md)
+- **Base-amount pecuniary-sanctions Guidelines consultation opened — 25 November 2026 (item 11).** AMLA opened a
+  new Level-3 consultation on the **draft Guidelines on determining the base amount for imposing pecuniary
+  sanctions** (**Art 53(11) AMLD6**; consultation paper dated 24 Nov 2026, [registered](../sources/README.md)).
+  Open **25 Nov 2026 – 25 Feb 2027**, with a **public hearing 12 Jan 2027**. The Guidelines are the downstream
+  companion to the **Art 53(10) AMLD6 RTS** (gravity indicators / four gravity categories, item 4): they take the
+  breach category as given and set, per category and legal form, a **base amount expressed as a percentage of a
+  relevant financial metric** (total annual turnover for legal persons / total gross annual income for natural
+  persons) via a **four-step method** — establish the breach type → the obliged-entity category & legal form →
+  the relevant financial metric (hierarchy of independent/reliable sources) → set the base amount from
+  [Table 1](../extracts/amla/GL-pecuniary-sanctions-base-amount-art53-11_consultation-paper.md#table-1)
+  (**0.25–0.50%** min/max for Category 1–2 and **0.50–5.00%** for Category 3–4 legal persons; **0.50–1.00%** and
+  **1.00–10.00%** respectively for natural persons). They stop at the base amount; the later
+  aggravating/mitigating adjustments (Art 53(6) AMLD6) are out of scope. Apply from **10 Jul 2027** (**10 Jul
+  2029** for the Art 3(3)(n)/(o) entities). Operative draft transcribed at
+  [`GL-pecuniary-sanctions-base-amount-art53-11_consultation-paper.md`](../extracts/amla/GL-pecuniary-sanctions-base-amount-art53-11_consultation-paper.md#sec-3).
+  — https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-determining-base-amount-imposing-pecuniary-sanctions_en
+  · [triage #121](triage/2026-11-25-issue-121.md)
 
 ## Next benchmark
 

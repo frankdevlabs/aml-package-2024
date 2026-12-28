@@ -61,6 +61,7 @@ extract_slices:
   - fiu-cross-border-rts-art31       # RTS on cross-border information exchange between FIUs (Art 31(3) AMLD6)
   - supervisory-colleges-fin-rts-art49   # RTS on the functioning of AML/CFT supervisory colleges — financial sector (Art 49(14) AMLD6)
   - supervisory-colleges-nonfin-rts-art50 # RTS on the functioning of AML/CFT supervisory colleges — non-financial sector (Art 50(13) AMLD6)
+  - pecuniary-sanctions-base-amount-guidelines-art53-11 # Guidelines on the base amount for pecuniary sanctions (Art 53(11) AMLD6)
 
 # REPURPOSED: post-adoption there are no active co-legislators. These map to the
 # implementation actors surfaced in STATUS.md instead.
