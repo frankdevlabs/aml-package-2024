@@ -10,6 +10,11 @@ Kamer expected before end-2026), the €3,000 cash limit (dossier 36.228), the U
 member-state-option choices (EDD for domicilieverleners/trust providers used; 15% UBO high-risk option
 declined — Aanhangsel nr. 2923, 3 Sep 2026), the contested "lastenluw" framing (ATR4058), and DNB's adoption of the AMLA risk
 methodology.
+Wwft from 10 Jul 2027; at the Raad van State for advice as of 24 Apr 2026), the €3,000 cash limit (dossier
+36.228), the UBO threshold, the contested "lastenluw" framing (ATR4058), and DNB's adoption of the AMLA risk
+methodology. A 25 Sep 2026 Kamervragen answer (crypto/CSAM) adds the government's view of the package's
+crypto/CASP dimension — the AMLR gatekeeper information-sharing basis from 10 Jul 2027 and AMLA's crypto-priority
+role (see [`netherlands.md`](netherlands.md) §e).
 
 > Add further Member States here if the tracker's scope widens; give each national source its own attributed
 > block and register it via the `register-document` skill so it lands in [`data/documents.yaml`](../data/documents.yaml).
