@@ -98,6 +98,7 @@ each year. Forward-looking dates are AMLA/government **targets**, not completed 
 | 2026-12-23 | AML/CFT supervisory-colleges RTS consultations (Art 49(14) + Art 50(13) AMLD6) close |
 | 2027-01-12 | Public hearing on the base-amount pecuniary-sanctions Guidelines (Art 53(11) AMLD6) |
 | 2027-02-25 | Base-amount pecuniary-sanctions Guidelines (Art 53(11) AMLD6) consultation closes |
+| 2026-11-30 | NL government answer **ah-1282684** (Patijn/Van der Lee) confirms the **AML package applies "onverkort" to "EU Inc."** (28th regime); restates Wwft → AMLR + Iwt (10 Jul 2027) and the Iwt domicilieverlener registration duty | [`docs/netherlands.md`](docs/netherlands.md) |
 | 2026-H2 | AMLA/EDPB stakeholder event on the information-sharing-partnerships joint Guidelines (Art 75 AMLR) |
 | 2026-09-30 | Group-wide RTS final draft to the Commission — *now "Final report published" on the regulatory-instruments tracker (flip detected 9 Nov 2026)* |
 | 2027-H1 | AMLA/EDPB **public consultation** on the information-sharing-partnerships joint Guidelines (Art 75 AMLR) |

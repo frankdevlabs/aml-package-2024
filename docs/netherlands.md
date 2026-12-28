@@ -103,6 +103,7 @@ more" test with risk-based supervision. See the [UBO provision](provisions/ubo-t
   ervoor dat deze nieuwe Europese regels lastenluw worden geïmplementeerd."* (See §e.)
 
 ## e. Other Dutch developments (to September 2026)
+## e. Other Dutch developments (to November 2026)
 
 - **DNB:** from 2027, DNB will calculate institutions' risk scores using the AMLA methodology in the RTS under
   Art 40(2) AMLD6; institutions should adapt data registration and register cross-border activities from 2026
@@ -186,3 +187,15 @@ Items 3 and 89 mainly **reaffirm** the repo's existing record (AMLR replaces the
 drives UBO registration from 10 Jul 2027) with a concrete parliamentary citation; item 88 is a **new** cabinet
 commitment to investigate burden relief in the UBO terugmeldplicht. The exchange fits the contested "lastenluw"
 fault line (§d above; [`fault-lines.md`](fault-lines.md)).
+- **AML package applies "onverkort" to "EU Inc." (30 Nov 2026):** In answer **ah-1282684** ([officielebekendmakingen.nl](https://zoek.officielebekendmakingen.nl/ah-1282684.html);
+  [`sources/README.md`](../sources/README.md)) to Kamervragen of the members **Patijn and Van der Lee** on the Dutch
+  position on the new EU corporate legal form ("EU Inc." / 28th regime), Minister **Vijlbrief (SZW)** — co-signing
+  with the staatssecretaris van Justitie en Veiligheid — states that the Council compromise of **23 Oct 2026** (the
+  mandate for trilogue) *"[bepaalt] expliciet … dat het Europese anti-witwaspakket onverkort van toepassing blijft"*
+  — the **AML package remains fully applicable** to EU Inc. as a safeguard against witwassen/fraude. The answer also
+  restates NL transposition: **domicilieverleners** (address/company-service providers) fall under the Wwft, replaced
+  **from 10 July 2027** by the **AMLR** and the **Iwt**, and the **Iwt adds a registration obligation**
+  (registratieplicht) for domicilieverleners with the supervisor — a duty that "must also be implemented in all other
+  Member States" and that applies to EU Inc. undertakings. Package-adjacent **scope confirmation**, not a Level-2 or
+  transposition milestone. (On the EU Inc. file itself, cf. the cash-limit and single-rulebook scope — this answer does
+  not change the Iwt's status; see §a.)
