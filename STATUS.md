@@ -7,7 +7,7 @@
 | **Legal basis** | Article 114 TFEU (all three) |
 | **Applies / transposes from** | **10 July 2027** (AMLR, and AMLD6's general deadline); football agents and clubs from **10 July 2029**. AMLA operational since 1 July 2025 |
 | **Latest live workstream** | AMLA pipeline: **13 final drafts with the Commission** (none adopted), **2 sets of guidelines published**, **3 consultations open** — [pipeline](docs/amla-pipeline.md) · [what the final texts changed](docs/what-changed.md) |
-| **As of** | **25 December 2026** (= `data/tracker-state.yaml` `last_run`) |
+| **As of** | **28 December 2026** (= `data/tracker-state.yaml` `last_run`) |
 
 > Living snapshot — **not legal advice** ([`DISCLAIMER.md`](DISCLAIMER.md)). The three acts are sourced from
 > EUR-Lex, the pipeline from AMLA's [single rulebook tracker](https://www.amla.europa.eu/policy/single-rulebook-tracker_en),
