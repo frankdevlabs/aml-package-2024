@@ -43,10 +43,18 @@ see [triage #41](triage/2026-07-08-issue-41.md)). Operative drafts transcribed u
 | 11 | [Functioning of AML/CFT supervisory colleges — financial sector](../extracts/amla/RTS-supervisory-colleges-fin-art49-14_consultation-paper.md#article-1) | Art 49(14) AMLD6 | RTS | 23 Nov 2026 | 23 Dec 2026 | **Open** (newest; opened 23 Nov 2026; hearing 14 Dec 2026) | — |
 | 12 | [Functioning of AML/CFT supervisory colleges — non-financial sector](../extracts/amla/RTS-supervisory-colleges-nonfin-art50-13_consultation-paper.md#article-1) | Art 50(13) AMLD6 | RTS | 23 Nov 2026 | 23 Dec 2026 | **Open** (newest; opened 23 Nov 2026; hearing 14 Dec 2026) | — |
 | 11 | [Base amount for imposing pecuniary sanctions](../extracts/amla/GL-pecuniary-sanctions-base-amount-art53-11_consultation-paper.md#sec-3) | Art 53(11) AMLD6 | Guidelines | 25 Nov 2026 | 25 Feb 2027 | **Open** (newest; hearing 12 Jan 2027) | — |
+| 11 | [Outsourcing, reliance on CDD & other third-party arrangements](../extracts/amla/GL-outsourcing-reliance-art18-8_consultation-paper.md#sec-4) | Arts 18(8) & 50 AMLR; Art 54 AMLAR | Guidelines | 26 Nov 2026 | 26 Feb 2027 | **Open** (newest; hearing 10 Feb 2027) | — |
 
 Items 8–9 opened early July 2026 (confirmed on the consultations hub, 8 Jul 2026) and item 10 on 13 Jul 2026;
 consultation papers registered and transcribed under [`extracts/amla/`](../extracts/amla/). NB: the Art 69(3)
 instrument is an **ITS** per its cover page; AMLA's download filename mislabels it "RTS".
+
+**Item 11** (outsourcing / reliance GL, Art 18(8) & 50 AMLR + own-initiative Art 54 AMLAR) opened **26 Nov
+2026** ([triage #125](triage/2026-11-26-issue-125.md)) — rows beyond item 10 are added as the daily tracker
+detects them, so the "Status (21 Jul 2026)" column header applies only to items 1–10. The consultations hub
+listed **18 items** on 26 Nov 2026; several that opened between August and November 2026 (incl. the base-amount
+pecuniary-sanctions GL and the two supervisory-colleges RTS) are **not yet transcribed here** — a known backlog
+to work through one consultation at a time.
 
 Direct links to the consultation pages:
 - CDD (Art 28(1)): https://www.amla.europa.eu/policy/public-consultations/consultation-draft-rts-customer-due-diligence_en
@@ -62,6 +70,7 @@ Direct links to the consultation pages:
 - AML/CFT central database (Art 11(6) AMLAR): https://www.amla.europa.eu/policy/public-consultations/consultation-public-hearing-draft-rts-establishing-central-amlcft-database_en
 - Supervisory colleges — financial sector (Art 49(14) AMLD6): https://www.amla.europa.eu/policy/public-consultations/consultation-draft-rts-conditions-functioning-amlcft-supervisory-colleges-financial-sector_en
 - Supervisory colleges — non-financial sector (Art 50(13) AMLD6): https://www.amla.europa.eu/policy/public-consultations/consultation-draft-rts-conditions-functioning-amlcft-supervisory-colleges-non-financial-sector_en
+- Outsourcing, reliance on CDD & other third-party arrangements (Arts 18(8)/50 AMLR; Art 54 AMLAR): https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-reliance-outsourcing-and-third-party-arrangements_en
 
 ## Additional index-listed instruments (regulatory-instruments tracker, not on the consultations hub)
 
@@ -331,6 +340,25 @@ the *templates* (XBR/XBD, request/response) transmitted over FIU.net.
   [`GL-pecuniary-sanctions-base-amount-art53-11_consultation-paper.md`](../extracts/amla/GL-pecuniary-sanctions-base-amount-art53-11_consultation-paper.md#sec-3).
   — https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-determining-base-amount-imposing-pecuniary-sanctions_en
   · [triage #121](triage/2026-11-25-issue-121.md)
+- **Outsourcing / reliance guidelines consultation opened — 26 November 2026 (item 11).** AMLA opened a public
+  consultation on **draft Guidelines on outsourcing, reliance on customer due diligence performed by another
+  obliged entity and other third-party arrangements** (**Arts 18(8) and 50 AMLR**, plus AMLA's own initiative
+  under **Art 54 AMLAR**). Open **26 Nov 2026 – 26 Feb 2027**; **public hearing 10 Feb 2027** (14:00–16:00 CET).
+  The draft bundles **three sets of guidelines**: *general* guidelines (paras 16–40 — proportionality,
+  non-transfer of responsibility, written policies, a per-arrangement classification into outsourcing /
+  reliance / other third-party arrangement, written-agreement minimum content, third-country and
+  data-protection safeguards, audit/exit rights); **Guideline 1 on outsourcing** (paras 41–65 — criticality
+  classification, documentation/register, written agreements for critical functions, risk assessment, due
+  diligence, subcontracting, access/audit and termination rights, plus supervisory expectations on the
+  **Art 18(1)** prior notification (≥28 working days ahead; content in **Annex I**) and **Art 18(7)** prior
+  approval for certain collective investment undertakings (content in **Annex II**)); and **Guideline 2 on
+  reliance** on CDD by other obliged entities (paras 66–75 — reliance limited to the initial CDD measures under
+  **Art 20(1)(a)–(c)**, pre-reliance assessment, the **5-working-day** data-availability rule, intra-group
+  simplifications). From their date of application the Guidelines **replace the EBA Guidelines on the same
+  subject** (**Art 54(5) AMLAR**); they apply from a date to be set, except for obliged entities under
+  **Art 3(3)(n)–(o) AMLR** (to which they apply from **10 July 2029**). Operative text transcribed as
+  [`GL-outsourcing-reliance-art18-8_consultation-paper.md`](../extracts/amla/GL-outsourcing-reliance-art18-8_consultation-paper.md).
+  — [register](../sources/README.md) · [triage #125](triage/2026-11-26-issue-125.md) · https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-reliance-outsourcing-and-third-party-arrangements_en
 
 ## Next benchmark
 
