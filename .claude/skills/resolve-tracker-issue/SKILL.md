@@ -80,7 +80,9 @@ The entry point is the `/tracker-issue` command (or invoke this skill directly).
 ### `institutional` — Tier-1 procedural / advisory hit
 Decide whether the change is **substantive** (a real procedural step or position) or
 **noise** (rotating widget, transparency-meeting log, unchanged re-publish — common for
-T1-05/06/07). If substantive:
+T1-05/06/07). If substantive (write `STATUS.md` and the `docs/` pages per
+[`docs/reporting-standard.md`](../../../docs/reporting-standard.md): **replace** the field, do not append to it;
+the superseded state goes to `TIMELINE.md`):
 - New procedural fact (committee referral, rapporteur, vote, meeting date) → update the
   relevant institution field (and **Next milestones**) in `STATUS.md` and add a sourced
   row to `TIMELINE.md`.
