@@ -13,16 +13,24 @@ patchwork of nationally-transposed AML directives with a directly-applicable **s
 - **[AMLD6](instruments/amld6-2024-1640.md)** — Directive (EU) 2024/1640: the architecture layer (national
   supervisors, FIUs, beneficial-ownership registers) that Member States must **transpose by 10 July 2027**.
 
-**Why it matters now.** The laws are settled; the live action is **implementation**. AMLA is running the
-**Level-2/3 pipeline** — a fast cadence of consultations turning the AMLR/AMLD6 mandates into detailed binding
-standards (the first wave is due to the Commission by **10 July 2026**). In parallel, Member States are
-transposing AMLD6 — in the **Netherlands** via the **Iwt**, which replaces the Wwft entirely from 10 July 2027.
+## Where it actually stands (December 2026)
 
-For a compliance audience, the headline operational shifts are: a directly-applicable rulebook (statutory
-references move from Wwft/AMLD4 to the AMLR); more prescriptive CDD; a lower UBO threshold ("**25% or more**");
-the **€3,000** Dutch cash limit (goods since 1 Jan 2026; services from 10 Jul 2027); new sectors in scope
-(crypto-asset service providers, virtual IBANs, football, high-value goods); and EU-level direct supervision
-from 2028.
+- **The three acts are settled.** Nobody is renegotiating them.
+- **The detail is not.** AMLA has delivered **15 of its 40 mandates**. Thirteen are draft standards that the **Commission still has
+  to adopt**; two are guidelines that apply from 1 January 2028. Three consultations are open until February and March 2027.
+- **The Netherlands is late in the process.** The implementation act (**Kamerstuk 37075**) went to the Tweede Kamer on
+  20 November 2026 and has to be in force by 10 July 2027.
+
+## What changes in practice
+
+- **Legal basis:** references move from the Wwft to the [AMLR](provisions/cdd-harmonisation.md).
+- **Customer due diligence:** prescribed minimum content, with more room for risk-based choices than AMLA first proposed.
+- **Beneficial owners:** the threshold becomes "[**25% or more**](provisions/ubo-threshold.md)".
+- **Cash:** a Dutch limit of [**€3,000**](provisions/cash-limit.md), for goods since 1 January 2026 and for services from 10 July
+  2027 if the bill passes.
+- **Reporting:** "[suspicious](provisions/reporting-suspicious.md)" instead of "unusual" transactions.
+- **New sectors:** all crypto-asset service providers, crowdfunding, credit intermediaries, [football and others](provisions/scope-expansion-casps.md).
+- **Supervision:** [AMLA itself](provisions/amla-direct-supervision.md) supervises about 40 groups from 2028.
 
 Where it stands today: [`STATUS.md`](../STATUS.md). The live pipeline: [`amla-pipeline.md`](amla-pipeline.md).
 The Dutch leg: [`netherlands.md`](netherlands.md). Key changes one-by-one: [`provisions/`](provisions/).

@@ -2,91 +2,98 @@
 
 | Field | Value |
 |---|---|
-| **Instruments** | **AMLR** (Reg (EU) [2024/1624](https://eur-lex.europa.eu/eli/reg/2024/1624/oj/eng)) · **AMLA** (Reg (EU) [2024/1620](https://eur-lex.europa.eu/eli/reg/2024/1620/oj/eng)) · **AMLD6** (Dir (EU) [2024/1640](https://eur-lex.europa.eu/eli/dir/2024/1640/oj/eng)) — see [digests](docs/instruments/) |
-| **Status** | **Adopted and in force.** OLP concluded May 2024 (OJ L, 19.6.2024). Not a pending file. |
+| **Instruments** | **AMLR** (Reg (EU) [2024/1624](https://eur-lex.europa.eu/eli/reg/2024/1624/oj/eng)) · **AMLA** (Reg (EU) [2024/1620](https://eur-lex.europa.eu/eli/reg/2024/1620/oj/eng)) · **AMLD6** (Dir (EU) [2024/1640](https://eur-lex.europa.eu/eli/dir/2024/1640/oj/eng)) — [digests](docs/instruments/) |
+| **Status** | **Adopted and in force** (OJ L, 19 Jun 2024). What still moves is the detail: AMLA's standards and guidelines, and national transposition |
 | **Legal basis** | Article 114 TFEU (all three) |
-| **Applies / transposes from** | **10 July 2027** (AMLR + AMLD6 general date); AMLR football sub-set from **10 July 2029**. **AMLA operational since 1 July 2025** (Frankfurt). |
-| **Latest live workstream** | AMLA **Level-2/3 pipeline** — 15 of 40 mandates delivered, three guideline consultations open. See [AMLA pipeline](docs/amla-pipeline.md). |
+| **Applies / transposes from** | **10 July 2027** (AMLR, and AMLD6's general deadline); football agents and clubs from **10 July 2029**. AMLA operational since 1 July 2025 |
+| **Latest live workstream** | AMLA pipeline: **13 final drafts with the Commission** (none adopted), **2 sets of guidelines published**, **3 consultations open** — [pipeline](docs/amla-pipeline.md) · [what the final texts changed](docs/what-changed.md) |
 | **As of** | **25 December 2026** (= `data/tracker-state.yaml` `last_run`) |
 
-> Living snapshot — **not legal advice** ([`DISCLAIMER.md`](DISCLAIMER.md)). The three instruments are sourced
-> from [`docs/instruments/`](docs/instruments/) + EUR-Lex; the live implementation workstream from AMLA's
-> [consultations hub](https://www.amla.europa.eu/policy/public-consultations_en) (mirrored in
-> [`docs/amla-pipeline.md`](docs/amla-pipeline.md)) and NL transposition ([`docs/netherlands.md`](docs/netherlands.md)).
-> Forward-looking dates (e.g. "direct supervision from 2028") are AMLA targets, not
-> completed events — verify before relying on them.
+> Living snapshot — **not legal advice** ([`DISCLAIMER.md`](DISCLAIMER.md)). The three acts are sourced from
+> EUR-Lex, the pipeline from AMLA's [single rulebook tracker](https://www.amla.europa.eu/policy/single-rulebook-tracker_en),
+> the Dutch bill from the Tweede Kamer. A final draft RTS or ITS is not law until the Commission adopts it and it
+> appears in the Official Journal. Extracts are working transcriptions — verify before relying on them.
 
 ## One-line status
 
-The AML Package is **adopted and in force**: AMLR and AMLD6 apply/transpose from **10 July 2027** and AMLA has
-been operational in Frankfurt since **1 July 2025**. The live action is no longer the legislature but **AMLA's
-Level-2/3 single-rulebook pipeline** — 15 of 40 mandates delivered, 13 of them now with the Commission — plus
-**national transposition**, where the Dutch Iwt is before the Tweede Kamer (Kamerstuk 37075).
+The package is **adopted** and applies from **10 July 2027**. AMLA has delivered **15 of its 40 mandates**, but the
+**Commission has not adopted any of the 13 draft standards** yet. The Dutch implementation act (**Kamerstuk 37075**)
+is before the **Tweede Kamer**. History: [`TIMELINE.md`](TIMELINE.md).
 
 ## Where each institution stands
 
-<!-- POST-ADOPTION: the OLP co-legislators (Council, Parliament) concluded their role on adoption in May 2024.
-     The live actors are the Commission (Level-2 delegated acts), AMLA (the implementation engine) and the
-     Member States (transposition). The five-field skeleton is kept for cross-tracker comparison. -->
+<!-- Post-adoption profile: Commission (adopts Level 2), AMLA (drafts Level 2/3, future supervisor), Netherlands
+     (transposition + national supervisors). The co-legislators finished in May 2024 and have no block here.
+     Format: docs/reporting-standard.md. Replace fields, do not append to them. -->
 
-### European Commission — Level-2 / delegated-act adopter
-- **Stage:** Holds 13 final draft RTS/ITS from AMLA; adopts them as delegated/implementing acts.
-- **Latest act:** No AMLA instrument adopted yet.
+### European Commission — adopts the Level-2 acts
+- **Stage:** Holds **13 final draft RTS/ITS** from AMLA; **none adopted**.
+- **Latest act:** None on an AMLA draft. The last submissions it received are the reporting-format ITS and the cross-border FIU RTS (30 Nov 2026) — [table](docs/amla-pipeline.md#final-drafts-with-the-commission).
 - **Owner:** DG FISMA.
-- **Position:** Endorses the single-rulebook architecture; may set a lower UBO threshold (15% or below) for high-risk sectors under Art 52 AMLR.
-- **Next:** Adopt the first delegated regulations (CDD, business-relationship triggers, pecuniary sanctions) after AMLA submission; publication in the OJ is the benchmark that changes status. — [pipeline](docs/amla-pipeline.md)
+- **Position:** Not stated on the individual drafts. By **10 July 2029** it must assess whether some high-risk companies get a lower beneficial-owner threshold, in principle at most 15% (Art 52(2) AMLR) — [provision](docs/provisions/ubo-threshold.md).
+- **Next:** Adopts the first delegated or implementing regulation; its OJ date starts the clock for the CDD, business-relationship and group-wide RTS, which apply **six months after entry into force**.
 
-### AMLA — Authority for Anti-Money Laundering (the implementation engine)
-- **Stage:** Operational since 1 Jul 2025; building the single rulebook (Level-2/3) and preparing direct supervision.
-- **Latest act:** **15 of 40 mandates delivered** (23 Dec 2026): 13 final RTS/ITS submitted to the Commission and two sets of guidelines published on 2 Dec 2026. Three guideline consultations are open. — [pipeline](docs/amla-pipeline.md) · [timeline](TIMELINE.md)
-- **Owner:** Chair **Bruna Szego**; Executive Director **Nicolas Vasse**; Frankfurt (MesseTurm).
-- **Position:** Deliver 24 of 40 mandates in 2026 (financial sector first, then non-financial); ~430 staff "cruising capacity" by end-2027. *Year-end self-report ("2026 in review", 23 Dec 2026): **15 of 40 mandates delivered** — below the 24-of-40 plan.*
-- **Next:** Close the three open consultations (25 Feb – 19 Mar 2027); select ~40 high-risk entities for direct supervision during 2027; direct supervision from **2028**. — [AMLA digest](docs/instruments/amla-2024-1620.md)
+### AMLA — drafts the single rulebook, future direct supervisor
+- **Stage:** **15 of 40 mandates delivered**; 3 consultations open, 4 closed and awaiting a final text — [pipeline](docs/amla-pipeline.md).
+- **Latest act:** Consultation on the **risk-factors guidelines** (18 Dec 2026, open to 19 Mar 2027 — [extract](extracts/amla/GL-risk-factors-art20-69_consultation-paper.md) · [AMLA](https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-risk-factors_en)); first two final guidelines on 2 Dec 2026 ([business-wide risk assessment](extracts/amla/GL-business-wide-risk-assessment-art10-4_final.md), [ongoing monitoring](extracts/amla/GL-ongoing-monitoring-art26-5_final.md) · [AMLA](https://www.amla.europa.eu/press-release-amla-publishes-guidelines-assessing-and-monitoring-money-laundering-risks_en)).
+- **Owner:** Chair **Bruna Szego**; Executive Director **Nicolas Vasse**; Frankfurt.
+- **Position:** The final texts leave more room for a risk-based approach than the drafts did (CDD, group-wide, monitoring) — [draft → final](#what-changed-in-the-latest-text-vs-earlier-reporting).
+- **Next:** Final RTS on the non-financial risk profile and supervisory colleges by 31 Mar 2027; selects ~40 entities for direct supervision in 2027, supervises them from **2028** — [provision](docs/provisions/amla-direct-supervision.md).
 
-### Co-legislators (Council & Parliament) — concluded
-- **Stage:** OLP concluded. AMLR/AMLA/AMLD6 adopted 31 May 2024, published OJ L 19.6.2024. No further co-legislator role on the basic acts.
+### Netherlands — transposition and national supervisors
+- **Stage:** Bill **37075** (*Implementatiewet ter voorkoming van witwassen en terrorismefinanciering*, Iwt) in **written preparation in the Tweede Kamer**. It replaces the Wwft.
+- **Latest act:** **Verslag** of the finance committee, 18 Dec 2026 (37075 nr. 5); bill, explanatory memorandum and Raad van State advice submitted 20 Nov 2026 — [what they say](docs/netherlands.md) · [register](sources/README.md).
+- **Owner:** Minister of Financiën, with Justitie en Veiligheid. Supervisors: DNB, AFM, BFT, the local deken, DFEI and the Kansspelautoriteit.
+- **Position:** Uses the options for a **€3,000 cash limit**, **EDD for trust service providers** and an exemption for **low-risk gambling** (football: decided later); **does not use** the lower beneficial-owner threshold — [options](docs/netherlands.md#member-state-options). The "lastenluw" claim is [contested](docs/fault-lines.md#1-light-touch-implementation-in-the-netherlands).
+- **Next:** *Nota naar aanleiding van het verslag*, then plenary debate; no date set.
 
 ### Advisory bodies & Member States
 
 | Body | Latest act (date) | Position |
 |---|---|---|
-| **EBA** | AML/CFT mandates & functions transferred to AMLA (end-Dec 2025 / Jan 2026) | Legacy EBA AML guidelines remain valid until replaced (Art 54(5) AMLAR) |
-| **Netherlands** | Iwt before the Tweede Kamer as **Kamerstuk 37075** (submitted 20 Nov 2026; committee questions in the verslag of 18 Dec 2026); cash limit €3,000 for goods in force since 1 Jan 2026 | Transposing via the **Iwt** (replaces the Wwft on 10 Jul 2027). EDD option used for trust-service providers, 15% UBO option declined; "lastenluw" intent contested by ATR — [`docs/netherlands.md`](docs/netherlands.md) |
+| **EBA** | AML/CFT mandates transferred to AMLA (end-Dec 2025) | Its guidelines stay valid until AMLA replaces them (Art 54(5) AMLAR) |
+| **Raad van State (NL)** | Advice W06.26.00123/III (12 Aug 2026) — [points and response](docs/netherlands.md#raad-van-state-advice) | Asked for monitoring of the risk-based approach, discrimination safeguards and a firmer basis for special-category and criminal data |
+| **ATR (NL)** | Advice ATR4058 (29 Sep 2025) — [response](docs/netherlands.md#light-touch-implementation-contested) | On several points **not** "lastenluw"; advised against submitting the bill unless amended. The government followed this in part |
 
 ## Next milestones to watch
 
-- [ ] **Pecuniary-sanctions RTS (Art 53(10) AMLD6) — final operative text pending.** AMLA finalised it (8–9 Jul 2026) but the Commission Delegated Regulation is not yet published; when it appears in the OJ, build `extracts/amla/RTS-pecuniary-sanctions-art53-10_final.md` against the consulted draft and clear `pending_operative_text`. — [pipeline](docs/amla-pipeline.md)
-- [ ] **Supervisory-cooperation ITS (Art 15(3) AMLAR) — Commission Implementing Regulation pending.** AMLA finalised the ITS on 21 Jul 2026 and the [operative text is transcribed](extracts/amla/ITS-supervisory-cooperation-art15-3_final.md); the status-changing event is its adoption and publication in the OJ. — [pipeline](docs/amla-pipeline.md)
-- [ ] **CCP RTS (amending Delegated Regulation (EU) 2018/1108) — Commission Delegated Regulation pending.** An EBA legacy instrument, not one of the AMLA mandates: the single rulebook tracker lists the draft RTS on central-contact-point appointment criteria (Art 45(9) AMLD) as *"To be adopted by the Commission and published in the OJEU"* (17 Aug 2026); the status-changing event is the Commission Delegated Regulation in the OJ, at which point register it and move it into the pipeline status table. — [pipeline](docs/amla-pipeline.md)
-- [ ] **26 February 2027** — AMLA **outsourcing / reliance guidelines** consultation closes (Arts 18(8)/50 AMLR + own-initiative Art 54 AMLAR; opened 26 Nov 2026, public hearing **10 Feb 2027**). From application these Guidelines **replace the EBA Guidelines on the same subject** (Art 54(5) AMLAR). — [pipeline](docs/amla-pipeline.md) · [extract](extracts/amla/GL-outsourcing-reliance-art18-8_consultation-paper.md)
-- [ ] Commission adopts the first AML **Delegated Regulation(s)** and publishes in the OJ (benchmark: any final RTS appears as a Commission Delegated Regulation).
-- [ ] **12 January 2027** — public hearing on the **base-amount pecuniary-sanctions Guidelines** (Art 53(11) AMLD6); **consultation closes 25 February 2027**. — [pipeline](docs/amla-pipeline.md)
-- [ ] **5 February 2027** — public hearing on the **risk-factors Guidelines** (7 AMLR mandates); **19 March 2027** — its consultation closes. — [pipeline](docs/amla-pipeline.md)
-- [ ] **H1 2027** — AMLA/EDPB public consultation on the **information-sharing-partnerships joint Guidelines** (Art 75 AMLR); stakeholder event held on 30 Nov 2026 with technology providers.
-- [ ] **NL Iwt (37075)** — nota naar aanleiding van het verslag, then plenary debate; no date set. — [`docs/netherlands.md`](docs/netherlands.md)
-- [ ] **NL implementatiebesluit** — secondary legislation under the Iwt, to be consulted separately.
-- [ ] **NL UBO-determination handleiding** — guide for determining the UBO of common structures (stichtingen/verenigingen), in preparation by Financiën with DFEI, the KvK and JenV (announced in the 5 Nov 2026 Kamervragen answer); no date. — [`docs/netherlands.md`](docs/netherlands.md)
-- [ ] Re-verify the [AMLA consultations hub](https://www.amla.europa.eu/policy/public-consultations_en) at least monthly (11 consultations were planned for Q2 2026 alone).
-- [ ] **2027** — AMLA selects ~40 high-risk financial groups for direct supervision; **2028** — direct supervision begins.
-- [ ] **10 July 2029** — AMLR football-agents/clubs sub-set applies; AMLD6 Article 18 deadline.
+- [ ] **First AMLA standard adopted by the Commission** and published in the OJ; then add the adopted text and compute its application date — [13 candidates](docs/amla-pipeline.md#final-drafts-with-the-commission).
+- [ ] **Netherlands — nota naar aanleiding van het verslag** on bill 37075, then the plenary debate — [page](docs/netherlands.md).
+- [ ] **12 January 2027** — AMLA hearing on the base-amount guidelines for fines (Art 53(11) AMLD6).
+- [ ] **5 February 2027** — AMLA hearing on the risk-factors guidelines (seven AMLR mandates).
+- [ ] **10 February 2027** — AMLA hearing on the outsourcing and reliance guidelines (Arts 18(8), 50 AMLR).
+- [ ] **25 February 2027** — consultation on the base-amount guidelines closes — [extract](extracts/amla/GL-pecuniary-sanctions-base-amount-art53-11_consultation-paper.md).
+- [ ] **26 February 2027** — consultation on the outsourcing and reliance guidelines closes — [extract](extracts/amla/GL-outsourcing-reliance-art18-8_consultation-paper.md).
+- [ ] **19 March 2027** — consultation on the risk-factors guidelines closes — [extract](extracts/amla/GL-risk-factors-art20-69_consultation-paper.md).
+- [ ] **31 March 2027** — AMLA target for the final RTS on the non-financial risk profile and on supervisory colleges.
+- [ ] **Q2 2027** — AMLA–EDPB consultation on joint guidelines for information-sharing partnerships (Art 75 AMLR).
+- [ ] **10 July 2027** — AMLR applies; AMLD6 transposition deadline; target date for the Iwt.
+- [ ] **During 2027** — AMLA selects ~40 entities for direct supervision, which begins in 2028.
+- [ ] **Netherlands — implementatiebesluit** and the ministerial exemptions under the Iwt; consultation not announced.
+- [ ] **Netherlands — UBO guide** for foundations and associations, promised by the minister; no date set — [page](docs/netherlands.md).
+- [ ] **Central contact points** — Commission adoption of the EBA-era RTS amending Delegated Regulation (EU) 2018/1108 ([pipeline](docs/amla-pipeline.md#eba-era-instrument)).
 
-## What changed: from the Wwft/AMLD4 regime to the AML Package
+Resolved milestones are in [`TIMELINE.md`](TIMELINE.md) and [`docs/triage/`](docs/triage/).
 
-<!-- The myth-buster for a compliance audience: the operational shifts from the current (AMLD4/Wwft) regime to
-     the adopted AMLR. "Latest text" = the adopted AMLR/AMLD6, not a Council compromise. Full table:
-     docs/what-changed.md; provision detail: data/positions.csv + docs/provisions/. -->
+## What changed in the latest text vs earlier reporting
 
-Each row traces a provision **current law (AMLD4 / Wwft) → adopted AML Package (in force; applies 10 Jul 2027)**.
-Headline subset only; the full table is in [`docs/what-changed.md`](docs/what-changed.md). Positions:
-[`data/positions.csv`](data/positions.csv).
+Two things moved. The first table reads **current law → adopted package**. The second reads **consulted draft →
+AMLA final text**, for the standards that private parties have to build to.
 
-| Provision | Current law (AMLD4 / NL Wwft) | Adopted AML Package |
+| Provision | Current law (AMLD4 / NL Wwft) | Adopted package |
 |---|---|---|
-| [**Single rulebook**](docs/provisions/cdd-harmonisation.md) | Directive (AMLD4) transposed into the Wwft; national divergence | **AMLR directly applicable**; most of the Wwft revoked 10 Jul 2027 |
-| [**UBO threshold**](docs/provisions/ubo-threshold.md) | "**more than 25%**" | "**25% or more**" (Art 52 AMLR); Commission may set 15% (or lower) for high-risk sectors |
-| [**Cash limit**](docs/provisions/cash-limit.md) | No EU-wide cap | EU cap **€10,000**; NL applies **€3,000** (goods since 1 Jan 2026; services from 10 Jul 2027) |
-| [**Obliged-entity scope**](docs/provisions/scope-expansion-casps.md) | Limited | + all CASPs, crowdfunding, certain credit intermediaries, football clubs/agents, high-value goods dealers; **virtual IBANs** in scope |
-| [**Reporting trigger (NL)**](docs/provisions/reporting-suspicious.md) | "ongebruikelijke" (unusual) transactions | shift toward "verdachte" (suspicious); FIU 5-working-day deadline; FIU-NL broader powers |
-| [**Supervision**](docs/provisions/amla-direct-supervision.md) | National supervisors only | **AMLA direct supervision** of ~40 high-risk groups (selected 2027, supervised from 2028) |
+| [**Single rulebook**](docs/provisions/cdd-harmonisation.md) | Directive, transposed into the Wwft | **Directly applicable** AMLR; the Wwft is withdrawn |
+| [**UBO threshold**](docs/provisions/ubo-threshold.md) | "more than 25%" | "**25% or more**" (Art 52 AMLR); NL does not use the option to go lower |
+| [**Cash limit**](docs/provisions/cash-limit.md) | No EU cap; NL €3,000 for goods since 1 Jan 2026 | EU cap **€10,000** (Art 80 AMLR); NL **€3,000**, services included from 10 Jul 2027 |
+| [**Who is covered**](docs/provisions/scope-expansion-casps.md) | Narrower list | Adds **all CASPs**, crowdfunding, credit intermediaries, football, high-value goods; virtual IBANs in scope |
+| [**Reporting (NL)**](docs/provisions/reporting-suspicious.md) | "ongebruikelijke" transactions | "**verdachte**" transactions; five working days to answer an FIU request |
+| [**Supervision**](docs/provisions/amla-direct-supervision.md) | National supervisors only | **AMLA directly supervises** ~40 high-risk entities from 2028 |
 
-**Full diff** (every provision, deep-linked to the operative text): [`docs/what-changed.md`](docs/what-changed.md).
+| Standard | Consulted draft | AMLA final text |
+|---|---|---|
+| [**CDD** (Art 28(1))](docs/provisions/cdd-harmonisation.md) | Fixed lists; organigram and rationale for "complex" structures; eID as default for remote onboarding | Lists mostly "**may include**"; organigram and complex-structure test **gone**; remote "alternative solutions" allowed if justified — [text](extracts/amla/RTS-cdd-art28-1_final.md#changed-against-the-consulted-draft) |
+| [**Group-wide** (Arts 16(4), 17(3))](docs/provisions/cdd-harmonisation.md) | Fixed minimum sharing; five third-country scenarios; from 10 Jul 2027 | Sharing "**when relevant**"; one third-country regime; from **six months after entry into force** — [text](extracts/amla/RTS-group-wide-art16-17_final.md#changed-against-the-consulted-draft) |
+| [**Reporting format** (Art 69(3))](docs/provisions/reporting-suspicious.md) | No application date; nine templates | From **10 Jul 2031**, suspicion reports **10 Jul 2032**; four datasets — [text](extracts/amla/ITS-reporting-format-art69-3_final.md#changed-against-the-consulted-draft) |
+| [**Risk assessment and monitoring guidelines**](docs/provisions/cdd-harmonisation.md) | No application date | From **1 Jan 2028**, almost six months after the AMLR itself — [BWRA](extracts/amla/GL-business-wide-risk-assessment-art10-4_final.md#changed-against-the-consulted-draft) · [monitoring](extracts/amla/GL-ongoing-monitoring-art26-5_final.md#changed-against-the-consulted-draft) |
+
+**Full diff** (every tracked provision, with deep links): [`docs/what-changed.md`](docs/what-changed.md).

@@ -13,7 +13,9 @@ with the live focus on AMLA's **Level-2/3 implementation pipeline** and **nation
 > "AMLD6" here = **Directive (EU) 2024/1640** — **not** the criminal-law Directive (EU) 2018/1673 (also
 > informally "6AMLD"). See [`tracker.yaml`](tracker.yaml) (`file_id` vs `keep_apart`).
 
-**Current status (high level):** see the full snapshot in **[`STATUS.md`](STATUS.md)**.
+**Current status (high level):** the package is **adopted** and applies from **10 July 2027**. AMLA has delivered **15 of
+its 40 mandates**, but the **Commission has not adopted any of the 13 draft standards** yet. The Dutch implementation act
+(**Kamerstuk 37075**) is before the **Tweede Kamer**. Snapshot: **[`STATUS.md`](STATUS.md)**.
 
 ---
 
@@ -23,8 +25,8 @@ Three layers, so links stay stable over time:
 
 | Layer | Folder | What it is | Mutable? |
 |---|---|---|---|
-| **Primary sources** | [`sources/`](sources/) | Register of every official document; the adopted acts are link-only (EUR-Lex), AMLA's consultation papers + SPD are committed under [`sources/amla/`](sources/amla/) | append-only |
-| **Operative-text extracts** | [`extracts/`](extracts/) | Diffable plain-text of the live **draft** Level-2/3 instruments out for AMLA consultation ([`extracts/amla/`](extracts/amla/)) — the moving parts; diff baseline for the eventual final RTS | versioned |
+| **Primary sources** | [`sources/`](sources/) | Register of every official document; the adopted acts are link-only (EUR-Lex), AMLA's consultation papers, final reports and SPD are committed under [`sources/amla/`](sources/amla/) | append-only |
+| **Operative-text extracts** | [`extracts/`](extracts/) | Diffable plain text of AMLA's Level-2/3 instruments ([`extracts/amla/`](extracts/amla/)): the consulted draft (`_consultation-paper.md`) and, for the main ones, AMLA's final text (`_final.md`) | versioned |
 | **Analysis** | [`docs/`](docs/) | The human-readable analysis that links *to* the layers above | living |
 
 ### Navigation
@@ -40,7 +42,8 @@ Three layers, so links stay stable over time:
 - **[`docs/institutional-positions.md`](docs/institutional-positions.md)** — the implementation actors.
 - **[`docs/fault-lines.md`](docs/fault-lines.md)** / **[`docs/stakeholders.md`](docs/stakeholders.md)** — contested issues / industry positions.
 - **[`sources/README.md`](sources/README.md)** — the document register.
-- **[`extracts/amla/`](extracts/amla/)** — operative text of the draft RTS/ITS/Guidelines.
+- **[`extracts/amla/`](extracts/amla/)** — operative text of the RTS, ITS and guidelines, draft and final.
+- **[`docs/reporting-standard.md`](docs/reporting-standard.md)** — how the status pages are written.
 
 ---
 
