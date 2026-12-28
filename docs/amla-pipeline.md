@@ -239,6 +239,13 @@ the *templates* (XBR/XBD, request/response) transmitted over FIU.net.
   event to watch is the Commission Delegated Regulation in the OJ. (Legal-basis nuance: the instrument amends the
   legacy Del. Reg (EU) 2018/1108 under Directive (EU) 2015/849 — verify the exact new-package mandate before
   relying.) — https://www.amla.europa.eu/policy/regulatory-instruments_en · [triage #83](triage/2026-08-17-issue-83.md)
+- **AMLA leadership speeches — September 2026.** Three external speaking engagements by AMLA leadership,
+  confirmed on the news page: Chair **Bruna Szego** at the **Central Bank of Montenegro 25th Anniversary
+  Conference** (**4 Sep 2026**); Executive Board Member **Simonas Krepšta** addressing the **Global Conference
+  on Criminal Finances and Cryptoassets** in Luxembourg (**15 Sep 2026**); and **Rikke-Louise Petersen** at the
+  **Nordic Financial Crime & Sanctions Forum** (**15 Sep 2026**). Communications / outreach milestones — **no
+  new RTS/ITS/GL or consultation**, no change to the pipeline; the newest regulatory items remain the July 2026
+  ones tracked above. — https://www.amla.europa.eu/resources/news-articles_en · [triage #93](triage/2026-09-24-issue-93.md)
 
 ## Next benchmark
 
