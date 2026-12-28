@@ -6,7 +6,7 @@ acts and guidelines, plus [national transposition](netherlands.md).
 
 **Primary sources (the live spine):**
 - AMLA — [Public consultations hub](https://www.amla.europa.eu/policy/public-consultations_en)
-- AMLA — [Regulatory instruments tracker](https://www.amla.europa.eu/policy/regulatory-instruments_en)
+- AMLA — [Regulatory instruments tracker](https://www.amla.europa.eu/policy/single-rulebook-tracker_en)
 - SPD 2026–2028 (4 Feb 2026) — [`sources/README.md`](../sources/README.md) · [PDF](https://www.amla.europa.eu/document/download/27549516-d110-4e91-b1ed-d3552b8f9661_en?filename=AMLA+SPD+2026-2028.pdf)
 - Annex XI to the SPD (RTS/ITS/GL planning) — [`sources/README.md`](../sources/README.md)
 
@@ -27,24 +27,24 @@ pecuniary-sanctions RTS (item 4) moved to **Final report published** per the reg
 see [triage #41](triage/2026-07-08-issue-41.md)). Operative drafts transcribed under
 [`extracts/amla/`](../extracts/amla/); source PDFs in [`sources/README.md`](../sources/README.md).
 
-| # | Instrument | Legal basis | Type | Opened | Closes | Status (24 Sep 2026) | Final / submission target |
+| # | Instrument | Legal basis | Type | Opened | Closes | Status (28 Dec 2026) | Final / submission target |
 |---|---|---|---|---|---|---|---|
 | 1 | [Supervisory-system cooperation (direct supervision)](../extracts/amla/ITS-supervisory-cooperation-art15-3_consultation-paper.md#section-1) | Art 15(3) AMLAR | ITS | 16 Dec 2025 | 27 Jan 2026 | **Finalised** (21 Jul 2026) — [final report registered](../sources/README.md), [`_final.md` extract](../extracts/amla/ITS-supervisory-cooperation-art15-3_final.md) | **Finalised → to Commission** (press release 21 Jul 2026); Commission Implementing Regulation pending |
-| 2 | [Customer Due Diligence](../extracts/amla/RTS-cdd-art28-1_consultation-paper.md#article-1) | Art 28(1) AMLR | RTS | 9 Feb 2026 | 8 May 2026 | **Final report published** (flip detected 9 Nov 2026; final-report PDF + `_final.md` extract pending) | **Finalised → to Commission** (first-wave, due 10 Jul 2026); Commission Delegated Regulation pending |
-| 3 | [Business relationships / occasional / linked transactions & thresholds](../extracts/amla/RTS-business-relationships-art19-9_consultation-paper.md#article-2) | Art 19(9) AMLR | RTS | 9 Feb 2026 | 8 May 2026 | **Final report published** (flip detected 9 Nov 2026; final-report PDF + `_final.md` extract pending) | **Finalised → to Commission** (first-wave, due 10 Jul 2026); Commission Delegated Regulation pending |
+| 2 | [Customer Due Diligence](../extracts/amla/RTS-cdd-art28-1_consultation-paper.md#article-1) | Art 28(1) AMLR | RTS | 9 Feb 2026 | 8 May 2026 | **Final report published** (1 Oct 2026) — [`_final.md` extract](../extracts/amla/RTS-cdd-art28-1_final.md) | With the Commission |
+| 3 | [Business relationships / occasional / linked transactions & thresholds](../extracts/amla/RTS-business-relationships-art19-9_consultation-paper.md#article-2) | Art 19(9) AMLR | RTS | 9 Feb 2026 | 8 May 2026 | **Final report published** (1 Oct 2026) — [`_final.md` extract](../extracts/amla/RTS-business-relationships-art19-9_final.md) | With the Commission |
 | 4 | [Pecuniary sanctions, administrative measures & periodic penalty payments](../extracts/amla/RTS-pecuniary-sanctions-art53-10_consultation-paper.md#article-1) | Art 53(10) AMLD6 | RTS | 9 Feb 2026 | 9 Mar 2026 | **Final report published** (8 Jul 2026; [PDF registered](../sources/README.md), `_final.md` extract pending) — feedback published 9 Jul 2026 | **Finalised → to Commission** (press release 8 Jul 2026); operative Commission Delegated Regulation pending |
-| 5 | [Group-wide minimum requirements & third-country measures](../extracts/amla/RTS-group-wide-art16-17_consultation-paper.md#article-1) | Arts 16(4) & 17(3) AMLR | RTS | 16 Apr 2026 | 15 Jun 2026 | **Final report published** (flip detected 9 Nov 2026; final-report PDF + `_final.md` extract pending) | **Finalised → to Commission** (final draft was due 30 Sep 2026); Commission Delegated Regulation pending |
-| 6 | [Business-wide risk assessment](../extracts/amla/GL-business-wide-risk-assessment-art10-4_consultation-paper.md#sec-2) | Art 10(4) AMLR | Guidelines | 16 Apr 2026 | 15 Jul 2026 | **Closed** (15 Jul 2026; hearing 28 May 2026) | Final GL expected **Q4 2026** |
-| 7 | [Ongoing monitoring of a business relationship](../extracts/amla/GL-ongoing-monitoring-art26-5_consultation-paper.md#sec-2) | Art 26(5) AMLR | Guidelines | 3 Jun 2026 | 3 Sep 2026 | **Closed** (3 Sep 2026; public hearing concluded 2 Jul 2026) | Final GL to Commission pending |
-| 8 | [Format for reporting suspicions & providing transaction records](../extracts/amla/ITS-reporting-format-art69-3_consultation-paper.md#article-1) | Art 69(3) AMLR | ITS | 2 Jul 2026 | 20 Sep 2026 | **Closed** (20 Sep 2026; public hearing 9 Sep 2026) | Final ITS to Commission pending |
-| 9 | [Cross-border information exchange between FIUs](../extracts/amla/RTS-fiu-cross-border-art31-3_consultation-paper.md#article-1) | Art 31(3) AMLD6 | RTS | 6 Jul 2026 | 6 Oct 2026 | **Open** | — |
-| 10 | [Inherent & residual risk profile — non-financial sector](../extracts/amla/RTS-nonfin-risk-profile-art40-2_consultation-paper.md#article-2) | Art 40(2) AMLD6 | RTS | 13 Jul 2026 | 27 Sep 2026 | **Open** (hearing 10 Sep 2026) | — |
-| 11 | [AML/CFT central database](../extracts/amla/RTS-central-database-art11-6_consultation-paper.md#article-1) | Art 11(6) AMLAR | RTS | 7 Oct 2026 | 3 Nov 2026 | **Open** (newest; consulted via public hearing 3 Nov 2026) | — |
-| 11 | [Functioning of AML/CFT supervisory colleges — financial sector](../extracts/amla/RTS-supervisory-colleges-fin-art49-14_consultation-paper.md#article-1) | Art 49(14) AMLD6 | RTS | 23 Nov 2026 | 23 Dec 2026 | **Open** (newest; opened 23 Nov 2026; hearing 14 Dec 2026) | — |
-| 12 | [Functioning of AML/CFT supervisory colleges — non-financial sector](../extracts/amla/RTS-supervisory-colleges-nonfin-art50-13_consultation-paper.md#article-1) | Art 50(13) AMLD6 | RTS | 23 Nov 2026 | 23 Dec 2026 | **Open** (newest; opened 23 Nov 2026; hearing 14 Dec 2026) | — |
-| 11 | [Base amount for imposing pecuniary sanctions](../extracts/amla/GL-pecuniary-sanctions-base-amount-art53-11_consultation-paper.md#sec-3) | Art 53(11) AMLD6 | Guidelines | 25 Nov 2026 | 25 Feb 2027 | **Open** (newest; hearing 12 Jan 2027) | — |
-| 11 | [Outsourcing, reliance on CDD & other third-party arrangements](../extracts/amla/GL-outsourcing-reliance-art18-8_consultation-paper.md#sec-4) | Arts 18(8) & 50 AMLR; Art 54 AMLAR | Guidelines | 26 Nov 2026 | 26 Feb 2027 | **Open** (newest; hearing 10 Feb 2027) | — |
-| 11 | [Risk factors & suspicious-activity indicators (7 AMLR mandates)](../extracts/amla/GL-risk-factors-art20-69_consultation-paper.md#guideline-1) | Arts 20(3), 32(1), 34(5), 37(3), 40(2), 42(2) & 69(5) AMLR | Guidelines | 18 Dec 2026 | 19 Mar 2027 | **Open** (newest; hearing 5 Feb 2027) | — |
+| 5 | [Group-wide minimum requirements & third-country measures](../extracts/amla/RTS-group-wide-art16-17_consultation-paper.md#article-1) | Arts 16(4) & 17(3) AMLR | RTS | 16 Apr 2026 | 15 Jun 2026 | **Final report published** (1 Oct 2026) — [`_final.md` extract](../extracts/amla/RTS-group-wide-art16-17_final.md) | With the Commission |
+| 6 | [Business-wide risk assessment](../extracts/amla/GL-business-wide-risk-assessment-art10-4_consultation-paper.md#sec-2) | Art 10(4) AMLR | Guidelines | 16 Apr 2026 | 15 Jul 2026 | **Final report published** (2 Dec 2026) — [`_final.md` extract](../extracts/amla/GL-business-wide-risk-assessment-art10-4_final.md) | Final; applies from 1 Jan 2028 |
+| 7 | [Ongoing monitoring of a business relationship](../extracts/amla/GL-ongoing-monitoring-art26-5_consultation-paper.md#sec-2) | Art 26(5) AMLR | Guidelines | 3 Jun 2026 | 3 Sep 2026 | **Final report published** (2 Dec 2026) — [`_final.md` extract](../extracts/amla/GL-ongoing-monitoring-art26-5_final.md) | Final; applies from 1 Jan 2028 |
+| 8 | [Format for reporting suspicions & providing transaction records](../extracts/amla/ITS-reporting-format-art69-3_consultation-paper.md#article-1) | Art 69(3) AMLR | ITS | 2 Jul 2026 | 20 Sep 2026 | **Final report published** (30 Nov 2026) — [`_final.md` extract](../extracts/amla/ITS-reporting-format-art69-3_final.md) | With the Commission |
+| 9 | [Cross-border information exchange between FIUs](../extracts/amla/RTS-fiu-cross-border-art31-3_consultation-paper.md#article-1) | Art 31(3) AMLD6 | RTS | 6 Jul 2026 | 6 Oct 2026 | **Final report published** (30 Nov 2026) — [PDF registered](../sources/README.md) | With the Commission |
+| 10 | [Inherent & residual risk profile — non-financial sector](../extracts/amla/RTS-nonfin-risk-profile-art40-2_consultation-paper.md#article-2) | Art 40(2) AMLD6 | RTS | 13 Jul 2026 | 27 Sep 2026 | **Closed** (27 Sep 2026) | 31 Mar 2027 |
+| 11 | [AML/CFT central database](../extracts/amla/RTS-central-database-art11-6_consultation-paper.md#article-1) | Art 11(6) AMLAR | RTS | 7 Oct 2026 | 3 Nov 2026 | **Closed** (3 Nov 2026) | — |
+| 12 | [Functioning of AML/CFT supervisory colleges — financial sector](../extracts/amla/RTS-supervisory-colleges-fin-art49-14_consultation-paper.md#article-1) | Art 49(14) AMLD6 | RTS | 23 Nov 2026 | 23 Dec 2026 | **Closed** (23 Dec 2026) | 31 Mar 2027 |
+| 13 | [Functioning of AML/CFT supervisory colleges — non-financial sector](../extracts/amla/RTS-supervisory-colleges-nonfin-art50-13_consultation-paper.md#article-1) | Art 50(13) AMLD6 | RTS | 23 Nov 2026 | 23 Dec 2026 | **Closed** (23 Dec 2026) | 31 Mar 2027 |
+| 14 | [Base amount for imposing pecuniary sanctions](../extracts/amla/GL-pecuniary-sanctions-base-amount-art53-11_consultation-paper.md#sec-3) | Art 53(11) AMLD6 | Guidelines | 25 Nov 2026 | 25 Feb 2027 | **Open** (hearing 12 Jan 2027) | 30 Jun 2027 |
+| 15 | [Outsourcing, reliance on CDD & other third-party arrangements](../extracts/amla/GL-outsourcing-reliance-art18-8_consultation-paper.md#sec-4) | Arts 18(8) & 50 AMLR; Art 54 AMLAR | Guidelines | 26 Nov 2026 | 26 Feb 2027 | **Open** (hearing 10 Feb 2027) | 10 Jul 2027 |
+| 16 | [Risk factors & suspicious-activity indicators (7 AMLR mandates)](../extracts/amla/GL-risk-factors-art20-69_consultation-paper.md#guideline-1) | Arts 20(3), 32(1), 34(5), 37(3), 40(2), 42(2) & 69(5) AMLR | Guidelines | 18 Dec 2026 | 19 Mar 2027 | **Open** (hearing 5 Feb 2027) | 10 Jul 2027 |
 
 Items 8–9 opened early July 2026 (confirmed on the consultations hub, 8 Jul 2026) and item 10 on 13 Jul 2026;
 consultation papers registered and transcribed under [`extracts/amla/`](../extracts/amla/). NB: the Art 69(3)
@@ -76,7 +76,7 @@ Direct links to the consultation pages:
 
 ## Additional index-listed instruments (regulatory-instruments tracker, not on the consultations hub)
 
-AMLA's [regulatory-instruments index](https://www.amla.europa.eu/policy/regulatory-instruments_en) (re-checked
+AMLA's [regulatory-instruments index](https://www.amla.europa.eu/policy/single-rulebook-tracker_en) (re-checked
 **8 July 2026**; page "Last update" 8 Jul 2026) lists further draft instruments not on the
 [public-consultations hub](https://www.amla.europa.eu/policy/public-consultations_en). On 8 Jul 2026 three of
 them advanced to **Final report published** (per [triage #41](triage/2026-07-08-issue-41.md)); the Home-Host
@@ -91,9 +91,8 @@ final-report PDF is pending retrieval. The three finalised ITS final reports wer
 | FIU reporting to the EPPO | Art 81(1) AMLR | ITS | **Final report published** — [PDF registered](../sources/README.md), extract pending |
 | AMLA reporting to the EPPO | Art 41(2) AMLAR | ITS | **Final report published** — [PDF registered](../sources/README.md), extract pending |
 | FIU-to-FIU exchanges | Art 31(2) AMLD6 | ITS | **Final report published** — [PDF registered](../sources/README.md), extract pending |
-| Home-Host Supervisory Cooperation | Art 46(4) AMLD6 | RTS | **Consultation closed** — paper/dates/text pending |
+| Home-Host Supervisory Cooperation | Art 46(4) AMLD6 | RTS | **Final report published** (1 Oct 2026) — [PDF registered](../sources/README.md) |
 | Central contact points — criteria for appointment (amending Del. Reg (EU) 2018/1108) | Art 45(9) AMLD | RTS | **To be adopted by the Commission and published in the OJEU** (advanced 17 Aug 2026) — final draft RTS with the Commission, awaiting a Commission Delegated Regulation in the OJ; never on the consultations hub, no operative text on the index |
-| Home-Host Supervisory Cooperation | Art 46(4) AMLD6 | RTS | **Final report published** (flip detected 9 Nov 2026) — paper/final-report PDF/text pending |
 
 When a final-report or draft PDF surfaces for any of these, register the document and add its
 [`extracts/amla/`](../extracts/amla/) slice (a `..._final.md` sibling for the finalised instruments), then
@@ -196,7 +195,7 @@ the *templates* (XBR/XBD, request/response) transmitted over FIU.net.
   AMLD6, 6 Jul → 6 Oct 2026), both added to the status table above. **Follow-up completed 19 Jul 2026:** the
   four new-to-final final-report PDFs (Art 53(10), 81(1), 41(2), 31(2)) and both new consultation papers were
   retrieved from the AMLA site and [registered](../sources/README.md); `extracts/amla/` transcription pending.
-  — https://www.amla.europa.eu/policy/regulatory-instruments_en · [triage #41](triage/2026-07-08-issue-41.md)
+  — https://www.amla.europa.eu/policy/single-rulebook-tracker_en · [triage #41](triage/2026-07-08-issue-41.md)
 - **Supervisory-cooperation ITS finalised (Art 15(3) AMLAR, item 1) — 21 July 2026.** Press release *"AMLA
   finalises standards for supervisory cooperation in direct supervision"*, closing the loop on AMLA's
   **first-ever consultation** (16 Dec 2025 – 27 Jan 2026). Unlike the pecuniary-sanctions final report, this one
@@ -268,7 +267,7 @@ the *templates* (XBR/XBD, request/response) transmitted over FIU.net.
   instrument never appeared on the consultations hub), so **no `extracts/amla/` slice** yet; the status-changing
   event to watch is the Commission Delegated Regulation in the OJ. (Legal-basis nuance: the instrument amends the
   legacy Del. Reg (EU) 2018/1108 under Directive (EU) 2015/849 — verify the exact new-package mandate before
-  relying.) — https://www.amla.europa.eu/policy/regulatory-instruments_en · [triage #83](triage/2026-08-17-issue-83.md)
+  relying.) — https://www.amla.europa.eu/policy/single-rulebook-tracker_en · [triage #83](triage/2026-08-17-issue-83.md)
 - **AMLA leadership speeches — September 2026.** Three external speaking engagements by AMLA leadership,
   confirmed on the news page: Chair **Bruna Szego** at the **Central Bank of Montenegro 25th Anniversary
   Conference** (**4 Sep 2026**); Executive Board Member **Simonas Krepšta** addressing the **Global Conference
@@ -312,7 +311,7 @@ the *templates* (XBR/XBD, request/response) transmitted over FIU.net.
   per-provision content is asserted and the consulted drafts stay the diff baselines; register +
   `extracts/amla/..._final.md` transcription is a follow-up once PDFs are obtained. NB the index's
   self-reported "Last update: 7 October 2026" label is stale relative to the tracker's content hash.
-  — https://www.amla.europa.eu/policy/regulatory-instruments_en · [triage #113](triage/2026-11-09-issue-113.md)
+  — https://www.amla.europa.eu/policy/single-rulebook-tracker_en · [triage #113](triage/2026-11-09-issue-113.md)
 - **Two new consultations — AML/CFT supervisory colleges (Art 49(14) + Art 50(13) AMLD6) — opened 23 November 2026.**
   AMLA opened two draft RTS consultations on the conditions for the functioning of **AML/CFT supervisory colleges**,
   one for the **financial sector** (Art 49(14) AMLD6, items 11 above) and one for the **non-financial sector**
@@ -393,17 +392,13 @@ the *templates* (XBR/XBD, request/response) transmitted over FIU.net.
 
 ## Next benchmark
 
-**10 July 2026** — deadline for AMLA to submit the first-wave final draft RTS (CDD Art 28(1), business
-relationships Art 19(9), pecuniary sanctions Art 53(10) AMLD6) to the Commission. The status-changing event
-to watch for thereafter: **publication of any final RTS in the OJ as a Commission Delegated Regulation**.
+**Publication of the first AMLA standard in the OJ as a Commission Delegated or Implementing Regulation.** Thirteen
+final draft RTS/ITS are with the Commission; none has been adopted.
 
 ## Caveats
 
-- **Pipeline counts vary by source.** AMLA's SPD says "24 of 40 mandates in 2026"; KPMG breaks this into 13
+- **Pipeline counts vary by source.** AMLA's SPD planned 24 of 40 mandates in 2026; it delivered 15. KPMG breaks this into 13
   RTS / 6 ITS / 20 GL; one secondary source counts "~26 instruments through Q1 2027". Use AMLA's primary
   figures; treat secondary tallies as approximate.
-- **Group-wide RTS (item 5)** — closure **confirmed** on the consultations hub (16 Jun 2026): the consultation
-  page reads "The consultation is closed. Results will follow." Final draft targeted to the Commission by
-  30 Sep 2026 (a planned date, not yet an event).
-- Forward-looking items ("final GL Q4 2026", "final draft by 30 Sep 2026", ~430 staff by end-2027, direct
+- Forward-looking items (~430 staff by end-2027, direct
   supervision from 2028) are **planned/targeted dates** from AMLA's SPD and press releases, not completed events.

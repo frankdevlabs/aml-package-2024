@@ -22,24 +22,12 @@ national cash limit, the UBO threshold change, and the contested "lastenluw" fra
   (filed with the Raad van State milestone, not separately on internetconsultatie). The verslag confirms the
   bill is **aanhangig bij de Afdeling advisering van de Raad van State**. Law-firm analysis:
   [Finnius](https://finnius.com/en/consultation-on-implementation-act-on-anti-money-laundering-and-anti-terrorist-financing/).
-- **Current status (17 August 2026): RvS advice issued; NOT yet submitted (ingediend) to the Tweede Kamer.** The
-  Council of Ministers approved on **24 April 2026** sending the bill to the **Afdeling advisering van de Raad van
-  State** for advice — *"De minister van Financiën zal het voorstel om advies aanhangig doen maken bij de Afdeling
-  advisering van de Raad van State"* ([Besluitenlijst ministerraad 24 april 2026](https://open.overheid.nl/documenten/16cf634e-a9e2-4411-b302-b1264198c3a5/)).
-  The wetgevingskalender (WGK027204) dates the formal lodging — **adviesaanvraag aanhangig bij de Raad van State on
-  7 May 2026** — and now records the advice as **uitgebracht (delivered) on 13 August 2026** (milestone "Advies
-  Raad van State uitgebracht", 13-08-2026; RvS case ref **W06.26.00123/III**, "Meer informatie bij advies"). The
-  advice itself is **not yet public** — RvS advice is published together with the Kamerstuk on submission — and
-  **no Kamerstuk dossier number (36XXX) exists yet** (one is assigned only on submission). Next observable step:
-  the government's **nader rapport** and **submission to the Tweede Kamer**. Current pipeline marker: **"RvS advice
-  delivered; awaiting submission to the Tweede Kamer."**
-  The wetgevingskalender (WGK027204) now dates the formal lodging: the **adviesaanvraag was aanhangig bij de
-  Raad van State on 7 May 2026** (milestone "Adviesaanvraag aanhangig bij Raad van State", 07-05-2026). The RvS
-  advice has **not yet been uitgebracht** (delivered) — the "Advies Raad van State uitgebracht" label on the
-  page is help text for the adviesaanvraag element, carrying no date — and **no Kamerstuk dossier number
-  (36XXX) exists yet** (one is assigned only on submission). Current pipeline marker: **"at the Raad van State
-  for advice."**
-- **Submission expected before end-2026; two member-state-option choices confirmed (3 Sep 2026).** In written
+- **Current status: before the Tweede Kamer as Kamerstuk 37075.** The bill was submitted on **20 November 2026**
+  with the explanatory memorandum and the Raad van State advice (W06.26.00123/III, dated 12 August 2026) with the
+  nader rapport of 16 November 2026. The finance committee adopted its **verslag on 18 December 2026**; the next
+  step is the nota naar aanleiding van het verslag. Documents: `NL-KST-37075-1` to `-5` in the
+  [register](../sources/README.md).
+- **Two member-state-option choices confirmed before submission (3 Sep 2026).** In written
   answers to Kamervragen on the Albanian-resort / Dutch letterbox-firm reporting (min. Heinen, Financiën;
   [Aanhangsel Handelingen II 2025/26 nr. 2923](../sources/nl/NL-KAMERVRAGEN-2923_albania-letterbox-firms-aml-package_2026-09-03.pdf),
   kenmerk 2026Z13066, received 3 Sep 2026 — `NL-KAMERVRAGEN-2923`), the minister states the Iwt "wetsvoorstel
@@ -51,9 +39,7 @@ national cash limit, the UBO threshold change, and the contested "lastenluw" fra
   the option to lower the UBO threshold to **15%** in high-risk situations, "in lijn met de kabinetsinzet om
   administratieve lasten te verminderen" (see §c). The minister also notes NL pushed during negotiations for a
   **registration duty for domicilieverleners**, which is now part of the package.
-- **Lead ministry:** Financiën, with Justitie en Veiligheid and Economische Zaken co-responsible. Only a
-  *concept* memorie van toelichting exists (the consultation version); the definitive MvT appears with the
-  Kamerstuk on submission. The Iwt will be elaborated further in a separate **implementatiebesluit** (to be
+- **Lead ministry:** Financiën, with Justitie en Veiligheid and Economische Zaken co-responsible. The Iwt will be elaborated further in a separate **implementatiebesluit** (to be
   consulted later).
 - **Wetgevingskalender:** https://wetgevingskalender.overheid.nl/Regeling/WGK027204 *(blocks automated
   fetching — verify manually)*.
@@ -102,7 +88,6 @@ more" test with risk-based supervision. See the [UBO provision](provisions/ubo-t
   antiwitwasverordening in werking. Hierin staan gedetailleerdere regels op het gebied van UBO's. Ik zorg
   ervoor dat deze nieuwe Europese regels lastenluw worden geïmplementeerd."* (See §e.)
 
-## e. Other Dutch developments (to September 2026)
 ## e. Other Dutch developments (to November 2026)
 
 - **DNB:** from 2027, DNB will calculate institutions' risk scores using the AMLA methodology in the RTS under
@@ -154,6 +139,18 @@ more" test with risk-based supervision. See the [UBO provision](provisions/ubo-t
   which itself requires enforcement. The minister (with DFEI, the KvK and the minister of JenV) is preparing a
   **handleiding** on determining the UBO for common structures such as stichtingen and verenigingen — with
   sector input — to ease registration and give a uniform reading of the UBO concept.
+- **AML package applies "onverkort" to "EU Inc." (30 Nov 2026):** In answer **ah-1282684** ([officielebekendmakingen.nl](https://zoek.officielebekendmakingen.nl/ah-1282684.html);
+  [`sources/README.md`](../sources/README.md)) to Kamervragen of the members **Patijn and Van der Lee** on the Dutch
+  position on the new EU corporate legal form ("EU Inc." / 28th regime), Minister **Vijlbrief (SZW)** — co-signing
+  with the staatssecretaris van Justitie en Veiligheid — states that the Council compromise of **23 Oct 2026** (the
+  mandate for trilogue) *"[bepaalt] expliciet … dat het Europese anti-witwaspakket onverkort van toepassing blijft"*
+  — the **AML package remains fully applicable** to EU Inc. as a safeguard against witwassen/fraude. The answer also
+  restates NL transposition: **domicilieverleners** (address/company-service providers) fall under the Wwft, replaced
+  **from 10 July 2027** by the **AMLR** and the **Iwt**, and the **Iwt adds a registration obligation**
+  (registratieplicht) for domicilieverleners with the supervisor — a duty that "must also be implemented in all other
+  Member States" and that applies to EU Inc. undertakings. Package-adjacent **scope confirmation**, not a Level-2 or
+  transposition milestone. (On the EU Inc. file itself, cf. the cash-limit and single-rulebook scope — this answer does
+  not change the Iwt's status; see §a.)
 
 ## f. Parliamentary scrutiny — VVD "regeldruk" Kamervragen (Nov 2026)
 
@@ -187,15 +184,3 @@ Items 3 and 89 mainly **reaffirm** the repo's existing record (AMLR replaces the
 drives UBO registration from 10 Jul 2027) with a concrete parliamentary citation; item 88 is a **new** cabinet
 commitment to investigate burden relief in the UBO terugmeldplicht. The exchange fits the contested "lastenluw"
 fault line (§d above; [`fault-lines.md`](fault-lines.md)).
-- **AML package applies "onverkort" to "EU Inc." (30 Nov 2026):** In answer **ah-1282684** ([officielebekendmakingen.nl](https://zoek.officielebekendmakingen.nl/ah-1282684.html);
-  [`sources/README.md`](../sources/README.md)) to Kamervragen of the members **Patijn and Van der Lee** on the Dutch
-  position on the new EU corporate legal form ("EU Inc." / 28th regime), Minister **Vijlbrief (SZW)** — co-signing
-  with the staatssecretaris van Justitie en Veiligheid — states that the Council compromise of **23 Oct 2026** (the
-  mandate for trilogue) *"[bepaalt] expliciet … dat het Europese anti-witwaspakket onverkort van toepassing blijft"*
-  — the **AML package remains fully applicable** to EU Inc. as a safeguard against witwassen/fraude. The answer also
-  restates NL transposition: **domicilieverleners** (address/company-service providers) fall under the Wwft, replaced
-  **from 10 July 2027** by the **AMLR** and the **Iwt**, and the **Iwt adds a registration obligation**
-  (registratieplicht) for domicilieverleners with the supervisor — a duty that "must also be implemented in all other
-  Member States" and that applies to EU Inc. undertakings. Package-adjacent **scope confirmation**, not a Level-2 or
-  transposition milestone. (On the EU Inc. file itself, cf. the cash-limit and single-rulebook scope — this answer does
-  not change the Iwt's status; see §a.)

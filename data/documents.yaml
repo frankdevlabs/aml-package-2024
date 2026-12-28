@@ -109,8 +109,8 @@ documents:
     local: sources/amla/RTS-CDD-art28-1_consultation-paper_2026-02-09.pdf
     local_trackchanges: sources/amla/RTS-CDD-art28-1_trackchanges-from-EBA_2026-02-09.pdf
     notes: >-
-      First-wave RTS. Consultation 9 Feb – 8 May 2026 (closed). Final to Commission by 10 Jul 2026.
-      Track-changes version shows deltas from the EBA's 30 Oct 2025 draft. Extract:
+      First-wave RTS. Consultation 9 Feb – 8 May 2026 (closed). Final report published
+      1 Oct 2026: AMLA-RTS-CDD-ART28-FINAL. Track-changes version shows deltas from the EBA's 30 Oct 2025 draft. Extract:
       extracts/amla/RTS-cdd-art28-1_consultation-paper.md.
 
   - id: AMLA-RTS-BIZREL-ART19
@@ -122,8 +122,8 @@ documents:
     url: https://www.amla.europa.eu/policy/public-consultations/consultation-draft-rts-criteria-identifying-business-relationships-occasional-and-linked_en
     local: sources/amla/RTS-business-relationships-art19-9_consultation-paper_2026-02-09.pdf
     notes: >-
-      First-wave RTS. Consultation 9 Feb – 8 May 2026 (closed). Extract:
-      extracts/amla/RTS-business-relationships-art19-9_consultation-paper.md.
+      First-wave RTS. Consultation 9 Feb – 8 May 2026 (closed). Final report published 1 Oct 2026:
+      AMLA-RTS-BIZREL-ART19-FINAL. Extract: extracts/amla/RTS-business-relationships-art19-9_consultation-paper.md.
 
   - id: AMLA-RTS-SANCTIONS-ART53
     title: "Consultation paper — draft RTS on pecuniary sanctions, administrative measures & periodic penalty payments (Art 53(10) AMLD6)"
@@ -180,8 +180,8 @@ documents:
     url: https://www.amla.europa.eu/policy/public-consultations/consultation-draft-rts-group-wide-minimum-requirements-and-additional-measures-subsidiaries-and_en
     local: sources/amla/RTS-group-wide-art16-17_consultation-paper_2026-04-16.pdf
     notes: >-
-      Consultation 16 Apr – 15 Jun 2026 (closing/closed; hearing 20 May 2026). Final draft to Commission by
-      30 Sep 2026. Extract: extracts/amla/RTS-group-wide-art16-17_consultation-paper.md.
+      Consultation 16 Apr – 15 Jun 2026 (closed; hearing 20 May 2026). Final report published 1 Oct 2026:
+      AMLA-RTS-GROUPWIDE-ART16-17-FINAL. Extract: extracts/amla/RTS-group-wide-art16-17_consultation-paper.md.
 
   - id: AMLA-GL-BWRA-ART10
     title: "Consultation paper — draft Guidelines on the business-wide risk assessment (Art 10(4) AMLR)"
@@ -192,7 +192,8 @@ documents:
     url: https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-business-wide-risk-assessment_en
     local: sources/amla/GL-business-wide-risk-assessment-art10-4_consultation-paper_2026-04-16.pdf
     notes: >-
-      Consultation 16 Apr – 15 Jul 2026 (open; hearing 28 May 2026). Final GL expected Q4 2026. Extract:
+      Consultation 16 Apr – 15 Jul 2026 (closed; hearing 28 May 2026). Final Guidelines published 2 Dec 2026:
+      AMLA-GL-BWRA-ART10-FINAL. Extract:
       extracts/amla/GL-business-wide-risk-assessment-art10-4_consultation-paper.md.
 
   - id: AMLA-GL-MONITORING-ART26
@@ -204,7 +205,8 @@ documents:
     url: https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-ongoing-monitoring-business-relationship_en
     local: sources/amla/GL-ongoing-monitoring-art26-5_consultation-paper_2026-06-03.pdf
     notes: >-
-      Most recently opened consultation. 3 Jun – 3 Sep 2026 (open). Extract:
+      Consultation 3 Jun – 3 Sep 2026 (closed). Final Guidelines published 2 Dec 2026:
+      AMLA-GL-MONITORING-ART26-FINAL. Extract:
       extracts/amla/GL-ongoing-monitoring-art26-5_consultation-paper.md.
 
   - id: AMLA-GL-OUTSOURCING-ART18
@@ -216,7 +218,7 @@ documents:
     url: https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-reliance-outsourcing-and-third-party-arrangements_en
     local: sources/amla/GL-outsourcing-reliance-art18-8_consultation-paper_2026-11-26.pdf
     notes: >-
-      Most recently opened consultation. 26 Nov 2026 – 26 Feb 2027 (open; public hearing 10 Feb 2027).
+      Consultation 26 Nov 2026 – 26 Feb 2027 (open; public hearing 10 Feb 2027).
       Three sets of guidelines: general; Guideline 1 (outsourcing, Art 18 AMLR); Guideline 2 (reliance on CDD,
       Arts 48–49 AMLR). From application, replaces the EBA Guidelines on the same subject (Art 54(5) AMLAR).
       Extract: extracts/amla/GL-outsourcing-reliance-art18-8_consultation-paper.md.
@@ -283,7 +285,8 @@ documents:
     url: https://www.amla.europa.eu/policy/public-consultations/consultation-draft-its-format-reporting-suspicions-and-providing-transaction-records_en
     local: sources/amla/ITS-reporting-format-art69-3_consultation-paper_2026-07-02.pdf
     notes: >-
-      Open 2 Jul – 20 Sep 2026; public hearing 9 Sep 2026. Standardises the STR/SAR reporting format and
+      Consultation 2 Jul – 20 Sep 2026 (closed); public hearing 9 Sep 2026. Final report published 30 Nov
+      2026: AMLA-ITS-REPORTING-ART69-FINAL. Standardises the STR/SAR reporting format and
       transaction-record templates (Annexes I/II are separate data-point documents; an interpretative note
       and annexes PDF are also published). NB the AMLA download filename mislabels it "RTS"; the cover page
       confirms Implementing Technical Standards. Extract:
@@ -298,10 +301,12 @@ documents:
     url: https://www.amla.europa.eu/policy/public-consultations/consultation-draft-rts-cross-border-information-exchange-between-financial-intelligence-units_en
     local: sources/amla/RTS-fiu-cross-border-art31-3_consultation-paper_2026-07-06.pdf
     notes: >-
-      Open 6 Jul – 6 Oct 2026. Relevance/selection criteria for cross-border reports (XBRs) and disseminations
+      Consultation 6 Jul – 6 Oct 2026 (closed). Final report published 30 Nov 2026:
+      AMLA-RTS-FIU-XBORDER-ART31-FINAL. Relevance/selection criteria for cross-border reports (XBRs) and disseminations
       (XBDs) between FIUs via FIU.net (Ma³tch full-hit; receiving FIU assesses relevance). Distinct from the
       index-listed FIU-to-FIU ITS under Art 31(2) AMLD6. Extract:
       extracts/amla/RTS-fiu-cross-border-art31-3_consultation-paper.md.
+
   - id: AMLA-RTS-NONFIN-RISK-ART40
     title: "Consultation paper — draft RTS on the inherent & residual risk profile of the non-financial sector (Art 40(2) AMLD6)"
     body: AMLA
@@ -326,8 +331,7 @@ documents:
     url: https://www.amla.europa.eu/policy/public-consultations/consultation-public-hearing-draft-rts-establishing-central-amlcft-database_en
     local: sources/amla/RTS-central-database-art11-6_consultation-paper_2026-10-07.pdf
     notes: >-
-      Most recently opened consultation (hub count now 11). Consulted via a public hearing: 7 Oct – 3 Nov 2026
-      (open); public hearing 3 Nov 2026, 14:00–16:00 CET. Mandate under Art 11(6) AMLAR to specify the type of
+      Consulted via a public hearing: 7 Oct – 3 Nov 2026 (closed); public hearing 3 Nov 2026, 14:00–16:00 CET. Mandate under Art 11(6) AMLAR to specify the type of
       supervisory information transmitted to the central AML/CFT database and the procedures, formats and
       timelines. Draft RTS: 11 operative articles (the final entry-into-force clause is mislabelled "Article 3"
       in the source) + Annex I (categories of obliged entities) + Annex II (data points per article). Supervisors
@@ -338,6 +342,7 @@ documents:
       football clubs/agents (AMLR applies to them from 10 Jul 2029). Extract:
       extracts/amla/RTS-central-database-art11-6_consultation-paper.md. See docs/amla-pipeline.md and
       docs/triage/2026-10-07-issue-106.md.
+
   - id: AMLA-RTS-COLLEGES-FIN-ART49
     title: "Consultation paper — draft RTS on the conditions for the functioning of AML/CFT supervisory colleges in the financial sector (Art 49(14) AMLD6)"
     body: AMLA
@@ -347,7 +352,7 @@ documents:
     url: https://www.amla.europa.eu/policy/public-consultations/consultation-draft-rts-conditions-functioning-amlcft-supervisory-colleges-financial-sector_en
     local: sources/amla/RTS-supervisory-colleges-fin-art49-14_consultation-paper_2026-11-20.pdf
     notes: >-
-      Open 23 Nov – 23 Dec 2026; public hearing 14 Dec 2026. Paper dated 20 Nov 2026. Draft Commission Delegated
+      Consultation 23 Nov – 23 Dec 2026 (closed); public hearing 14 Dec 2026. Paper dated 20 Nov 2026. Draft Commission Delegated
       Regulation (27 articles + Annexes I/II) setting the terms of cooperation, risk-based meeting frequency, the
       lead supervisor's structure overview/member list, mutual assistance and coordinated supervisory approach for
       AML/CFT supervisory colleges in the financial sector (Art 49 AMLD6, incl. Art 49(1)(a)/(b) mandatory and
@@ -364,11 +369,12 @@ documents:
     url: https://www.amla.europa.eu/policy/public-consultations/consultation-draft-rts-conditions-functioning-amlcft-supervisory-colleges-non-financial-sector_en
     local: sources/amla/RTS-supervisory-colleges-nonfin-art50-13_consultation-paper_2026-11-20.pdf
     notes: >-
-      Open 23 Nov – 23 Dec 2026; public hearing 14 Dec 2026. Paper dated 20 Nov 2026. Draft Commission Delegated
+      Consultation 23 Nov – 23 Dec 2026 (closed); public hearing 14 Dec 2026. Paper dated 20 Nov 2026. Draft Commission Delegated
       Regulation (27 articles + Annexes I/II) for AML/CFT supervisory colleges in the non-financial sector (Art 50
       AMLD6) — the non-financial-sector companion to the Art 49(14) AMLD6 financial-sector colleges RTS (consulted
       the same day). Extract:
       extracts/amla/RTS-supervisory-colleges-nonfin-art50-13_consultation-paper.md.
+
   - id: AMLA-GL-SANCTIONS-BASE-ART53-11
     title: "Consultation paper — draft Guidelines on determining the base amount for imposing pecuniary sanctions (Art 53(11) AMLD6)"
     body: AMLA
@@ -378,13 +384,14 @@ documents:
     url: https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-determining-base-amount-imposing-pecuniary-sanctions_en
     local: sources/amla/GL-pecuniary-sanctions-base-amount-art53-11_consultation-paper_2026-11-24.pdf
     notes: >-
-      Newest consultation (opened 25 Nov 2026 – 25 Feb 2027; public hearing 12 Jan 2027). Level-3 Guidelines,
+      Consultation 25 Nov 2026 – 25 Feb 2027 (open; public hearing 12 Jan 2027). Level-3 Guidelines,
       the downstream companion to the Art 53(10) AMLD6 RTS (gravity categories) — these set the base-amount
       percentages of the relevant financial metric (turnover / gross income) per breach category, stopping
       before the Art 53(6) aggravating/mitigating adjustments. Four-step method; base amounts in Table 1
       (0.25–5.00% legal persons / 0.50–10.00% natural persons). Apply from 10 Jul 2027 (10 Jul 2029 for
       Art 3(3)(n)/(o) entities). Clean draft (plain pdftotext). Extract:
       extracts/amla/GL-pecuniary-sanctions-base-amount-art53-11_consultation-paper.md.
+
   - id: AMLA-GL-RISK-FACTORS
     title: "Consultation paper — draft Guidelines on risk factors (Arts 20(3), 32(1), 34(5), 37(3), 40(2), 42(2), 69(5) AMLR)"
     body: AMLA
@@ -394,7 +401,7 @@ documents:
     url: https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-risk-factors_en
     local: sources/amla/GL-risk-factors-art20-69_consultation-paper_2026-12-18.pdf
     notes: >-
-      Most recently opened consultation. 18 Dec 2026 – 19 Mar 2027 (open); public hearing 5 Feb 2027. A single
+      Consultation 18 Dec 2026 – 19 Mar 2027 (open); public hearing 5 Feb 2027. A single
       Level-3 instrument consolidating SEVEN AMLR mandates (Arts 20(3)/32(1)/34(5)/37(3)/40(2)/42(2)/69(5)) plus a
       dedicated NPO section; replaces the legacy EBA ML/TF risk-factor guidelines on application. SCOPE: "Art
       40(2)" here is Art 40(2) of the AMLR (CASP self-hosted wallets) — NOT Art 40(2) AMLD6 (the non-financial
@@ -421,6 +428,149 @@ documents:
       Commission; next benchmark is the Commission Implementing Regulation in the OJ.
       See docs/amla-pipeline.md and docs/triage/2026-07-21-issue-61.md.
 
+  - id: AMLA-RTS-SELECTION-ART12-FINAL
+    title: "Final report — draft RTS on the selection of obliged entities for direct supervision (Art 12(7) AMLAR)"
+    body: AMLA
+    date: 2025-12-16
+    limite: false
+    legal_basis: Art 12(7) AMLAR
+    url: https://www.amla.europa.eu/document/download/1c8bca18-fb5e-4b5e-afee-848111754238_en
+    local: sources/amla/RTS-direct-supervision-selection-art12-7_final-report_2025-12-16.pdf
+    notes: >-
+      Prepared under the EBA call for advice (consulted Mar–Jun 2025) and finalised by AMLA. Thresholds for
+      activity under the freedom to provide services (customers or transaction value) and the group-wide
+      residual-risk score used to select groups for direct supervision (first selection 2027, supervision from
+      2028). Application date still a placeholder. No extract.
+
+  - id: AMLA-RTS-FIN-RISK-ART40-FINAL
+    title: "Final report — draft RTS on the inherent & residual risk profile, financial sector (Art 40(2) AMLD6)"
+    body: AMLA
+    date: 2025-12-16
+    limite: false
+    legal_basis: Art 40(2) AMLD6
+    url: https://www.amla.europa.eu/document/download/c8782141-45bf-4ef9-9d66-33e2f90e607e_en
+    local: sources/amla/RTS-risk-profile-fin-art40-2_final-report_2025-12-16.pdf
+    notes: >-
+      Financial-sector companion of AMLA-RTS-NONFIN-RISK-ART40 — keep apart. Consulted Mar–Jun 2025 under the
+      EBA call for advice. Common datapoint list supervisors use to score obliged entities; applies from 31
+      Dec 2027. No extract.
+
+  - id: AMLA-RTS-CDD-ART28-FINAL
+    title: "Final report — draft RTS on customer due diligence (Art 28(1) AMLR)"
+    body: AMLA
+    date: 2026-10-01
+    limite: false
+    legal_basis: Art 28(1) AMLR
+    url: https://www.amla.europa.eu/document/download/e15ab2e5-4074-4de8-bb9d-613dd8b7fdd1_en
+    local: sources/amla/RTS-CDD-art28-1_final-report_2026-10-01.pdf
+    notes: >-
+      Published 1 Oct 2026 (cover date 30 Sep 2026); submitted to the Commission. 29 articles, 29 recitals,
+      Annex I (consulted draft: 33 articles). Applies six months after entry into force; football agents/clubs
+      10 Jul 2029. Extract with a list of changes against the consulted draft:
+      extracts/amla/RTS-cdd-art28-1_final.md. Next benchmark: Commission Delegated Regulation in the OJ.
+
+  - id: AMLA-RTS-BIZREL-ART19-FINAL
+    title: "Final report — draft RTS on business relationships, occasional and linked transactions & thresholds (Art 19(9) AMLR)"
+    body: AMLA
+    date: 2026-10-01
+    limite: false
+    legal_basis: Art 19(9) AMLR
+    url: https://www.amla.europa.eu/document/download/32e5aea0-52dc-4b0c-b93a-b0dd373fcd0f_en
+    local: sources/amla/RTS-business-relationships-art19-9_final-report_2026-10-01.pdf
+    notes: >-
+      Published 1 Oct 2026 (cover date 30 Sep 2026); submitted to the Commission. 4 articles, 17 recitals; no
+      additional lower thresholds. Applies six months after entry into force; football agents/clubs 10 Jul
+      2029. Extract with a list of changes against the consulted draft:
+      extracts/amla/RTS-business-relationships-art19-9_final.md. Next benchmark: Commission Delegated
+      Regulation in the OJ.
+
+  - id: AMLA-RTS-GROUPWIDE-ART16-17-FINAL
+    title: "Final report — draft RTS on group-wide minimum requirements & third-country measures (Arts 16(4)/17(3) AMLR)"
+    body: AMLA
+    date: 2026-10-01
+    limite: false
+    legal_basis: Arts 16(4) & 17(3) AMLR
+    url: https://www.amla.europa.eu/document/download/ffcb26fd-0a0e-4f4f-9c3d-9f3ce0a283b5_en
+    local: sources/amla/RTS-group-wide-art16-17_final-report_2026-10-01.pdf
+    notes: >-
+      Published 1 Oct 2026; submitted to the Commission. Applies six months after entry into force; football
+      agents/clubs 10 Jul 2029. Extract with a list of changes against the consulted draft:
+      extracts/amla/RTS-group-wide-art16-17_final.md. Next benchmark: Commission Delegated Regulation in the
+      OJ.
+
+  - id: AMLA-RTS-HOMEHOST-ART46-FINAL
+    title: "Final report — draft RTS on cooperation between home and host supervisors (Art 46(4) AMLD6)"
+    body: AMLA
+    date: 2026-10-01
+    limite: false
+    legal_basis: Art 46(4) AMLD6
+    url: https://www.amla.europa.eu/document/download/86561c3a-0910-445d-beb7-8f0a43360de0_en
+    local: sources/amla/RTS-home-host-cooperation-art46-4_final-report_2026-10-01.pdf
+    notes: >-
+      Published 1 Oct 2026; submitted to the Commission. Information exchange, inquiries and coordinated
+      approaches between home and host supervisors, financial and non-financial groups; branches under Art 47
+      AMLD6 out of scope. Applies from 10 Jul 2027. Consulted off-hub; no consulted draft held. No extract.
+
+  - id: AMLA-ITS-REPORTING-ART69-FINAL
+    title: "Final report — draft ITS on the format for reporting suspicions and providing transaction records (Art 69(3) AMLR)"
+    body: AMLA
+    date: 2026-11-30
+    limite: false
+    legal_basis: Art 69(3) AMLR
+    url: https://www.amla.europa.eu/document/download/2fdcdea1-1a17-4668-849c-d5bc762fb391_en
+    local: sources/amla/ITS-reporting-format-art69-3_final-report_2026-11-30.pdf
+    local_annexes: sources/amla/ITS-reporting-format-art69-3_final-annexes_2026-11-30.pdf
+    local_interpretative_note: sources/amla/ITS-reporting-format-art69-3_interpretative-note_2026-12-17.pdf
+    notes: >-
+      Published 30 Nov 2026; submitted to the Commission. Applies from 10 Jul 2031, except Art 8 (10 Jul 2027)
+      and Art 3 (10 Jul 2032), per the operative final article; the executive summary words the phasing
+      differently. Data-point annexes and an interpretative note are separate PDFs (note: PDF created 17 Dec
+      2026, publication date not established). Extract with a list of changes against the consulted draft:
+      extracts/amla/ITS-reporting-format-art69-3_final.md. Next benchmark: Commission Implementing Regulation
+      in the OJ.
+
+  - id: AMLA-RTS-FIU-XBORDER-ART31-FINAL
+    title: "Final report — draft RTS on cross-border information exchange between FIUs (Art 31(3) AMLD6)"
+    body: AMLA
+    date: 2026-11-30
+    limite: false
+    legal_basis: Art 31(3) AMLD6
+    url: https://www.amla.europa.eu/document/download/30577561-f478-42ad-9509-25639291d0a0_en
+    local: sources/amla/RTS-fiu-cross-border-art31-3_final-report_2026-11-30.pdf
+    notes: >-
+      Published 30 Nov 2026; submitted to the Commission. Separates Cross-Border Reports (hierarchy of
+      criteria, led by the customer's usual residence) from Cross-Border Disseminations (stricter, tiered
+      criteria); the receiving FIU assesses relevance. Applies from 10 Jul 2027. No extract. Next benchmark:
+      Commission Delegated Regulation in the OJ.
+
+  - id: AMLA-GL-BWRA-ART10-FINAL
+    title: "Final report — Guidelines on the business-wide risk assessment (Art 10(4) AMLR)"
+    body: AMLA
+    date: 2026-12-02
+    limite: false
+    legal_basis: Art 10(4) AMLR
+    url: https://www.amla.europa.eu/document/download/7d7a7071-aa17-4a5d-a726-108047df1a81_en
+    local: sources/amla/GL-business-wide-risk-assessment-art10-4_final-report_2026-12-02.pdf
+    notes: >-
+      Final Guidelines, published 2 Dec 2026 (no Commission adoption step). Apply from 1 Jan 2028 (football
+      agents/clubs 10 Jul 2029); a fully aligned assessment is due by 31 Dec 2028. Comply-or-explain runs two
+      months from the issuance date, which is still a placeholder pending translations. Extract with a list of
+      changes against the consulted draft: extracts/amla/GL-business-wide-risk-assessment-art10-4_final.md.
+
+  - id: AMLA-GL-MONITORING-ART26-FINAL
+    title: "Final report — Guidelines on ongoing monitoring of a business relationship (Art 26(5) AMLR)"
+    body: AMLA
+    date: 2026-12-02
+    limite: false
+    legal_basis: Art 26(5) AMLR
+    url: https://www.amla.europa.eu/document/download/566dc3b5-6b3c-433b-80c2-e55d1380fa80_en
+    local: sources/amla/GL-ongoing-monitoring-art26-5_final-report_2026-12-02.pdf
+    notes: >-
+      Final Guidelines, published 2 Dec 2026 (no Commission adoption step). Apply from 1 Jan 2028 (football
+      agents/clubs 10 Jul 2029). Comply-or-explain runs two months from the issuance date, which is still a
+      placeholder pending translations. Extract with a list of changes against the consulted draft:
+      extracts/amla/GL-ongoing-monitoring-art26-5_final.md.
+
   # --- AMLA — advisory notes / guidance (non-pipeline) --------------------
   - id: AMLA-ADVISORY-MICAR
     title: "Advisory note — ML/TF risks resulting from the end of the MiCAR transitional period and possible mitigating measures"
@@ -437,6 +587,32 @@ documents:
       no blanket de-risking, wind-down AML/CFT controls, scalable transaction monitoring, supervisory
       coordination, FIU information exchange). See docs/amla-pipeline.md.
 
+  # --- AMLA — thematic reports (non-pipeline) -----------------------------
+  - id: AMLA-REPORT-CCP
+    title: "Report on the Central Contact Point framework"
+    body: AMLA
+    date: 2026-12-03
+    limite: false
+    url: https://www.amla.europa.eu/amla-publishes-report-central-contact-point-framework_en
+    local: sources/amla/REPORT-central-contact-points_2026-12-03.pdf
+    notes: >-
+      Preparatory report for AMLA's own CCP RTS under Art 41(2) AMLD6 (final draft expected 2028). Based on two
+      surveys (6 Aug – 22 Sep 2026) of supervisors and of e-money/payment institutions; CASPs not covered.
+      Current framework considered broadly effective, applied inconsistently across Member States.
+
+  - id: AMLA-REPORT-CRYPTO
+    title: "Thematic Risk Report — ML/TF threats and vulnerabilities in the EU crypto-asset sector"
+    body: AMLA
+    date: 2026-12-15
+    limite: false
+    url: https://www.amla.europa.eu/amla-crypto-report-assessing-mltf-risks-eu-crypto-assets-sector_en
+    local: sources/amla/REPORT-crypto-asset-sector-mltf-risks_2026-12-15.pdf
+    notes: >-
+      Not a Level-2/3 instrument. Fraud is the predominant threat, followed by sanctions-related risk;
+      supervisory practice and CASP controls vary widely; five priorities for authorities and the private
+      sector. 296 authorised CASPs across 27 EEA/EU countries as of July 2026. Blockchain-analytics webinar
+      13 Jan 2027.
+
   # --- Netherlands (transposition) ----------------------------------------
   - id: NL-IWT-CONSULTATIE
     title: "Implementatiewet ter voorkoming van witwassen en terrorismefinanciering (Iwt) — internet consultation"
@@ -447,8 +623,8 @@ documents:
     wetgevingskalender: https://wetgevingskalender.overheid.nl/Regeling/WGK027204
     access: public-released
     notes: >-
-      Transposes AMLD6; replaces the Wwft from 10 Jul 2027. Consultation 4 Jul – 29 Aug 2025. As of 13 Jun
-      2026 at the Raad van State for advice; no Tweede Kamer dossier (36XXX) yet. See docs/netherlands.md.
+      Transposes AMLD6; replaces the Wwft from 10 Jul 2027. Consultation 4 Jul – 29 Aug 2025. Submitted
+      to the Tweede Kamer on 20 Nov 2026 as Kamerstukken II 37075 (NL-KST-37075-1 to -5). See docs/netherlands.md.
 
   - id: NL-IWT-CONSULTATIEVERSLAG
     title: "Consultatieverslag — Implementatiewet ter voorkoming van witwassen en terrorismefinanciering (Iwt)"
@@ -463,6 +639,68 @@ documents:
       2025 drew 46 responses (44 public). Reactions are addressed in §12 of the memorie van toelichting; the
       bill has since been submitted to the Afdeling advisering van de Raad van State. internetconsultatie
       status flipped to "Resultaat gepubliceerd" (detected 17 Jun 2026). See docs/netherlands.md.
+
+  - id: NL-KST-37075-1
+    title: "Kamerstukken II 37075, nr. 1 — koninklijke boodschap (Iwt)"
+    body: Netherlands
+    date: 2026-11-20
+    limite: false
+    file: sources/nl/NL-KST-37075-1_koninklijke-boodschap_2026-11-20.docx
+    url: https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Document(dbbdf279-2cd1-4fb8-abac-739603964b50)/resource
+    access: public-released
+    notes: >-
+      Submission of the Implementatiewet ter voorkoming van witwassen en terrorismefinanciering to the Tweede
+      Kamer on 20 Nov 2026 (message dated 19 Nov 2026; zaak 2026Z25823, document 2026D59792).
+
+  - id: NL-KST-37075-2
+    title: "Kamerstukken II 37075, nr. 2 — voorstel van wet (Iwt)"
+    body: Netherlands
+    date: 2026-11-20
+    limite: false
+    file: sources/nl/NL-KST-37075-2_voorstel-van-wet_2026-11-20.docx
+    url: https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Document(87c9916f-b602-41e7-b6f0-8384437feef1)/resource
+    access: public-released
+    notes: >-
+      Bill text (document 2026D59725). Transposes AMLD6, implements the AMLR and withdraws the Wwft; entry
+      into force by royal decree (Art 7.11). See docs/netherlands.md §a.
+
+  - id: NL-KST-37075-3
+    title: "Kamerstukken II 37075, nr. 3 — memorie van toelichting (Iwt)"
+    body: Netherlands
+    date: 2026-11-20
+    limite: false
+    file: sources/nl/NL-KST-37075-3_memorie-van-toelichting_2026-11-20.docx
+    url: https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Document(67eda0e3-360b-4450-9a46-4aab2f3acdb7)/resource
+    access: public-released
+    notes: >-
+      Explanatory memorandum (document 2026D59726). §2.1.1 tabulates every Member State option in the AMLR and
+      AMLD6 and whether the Netherlands uses it. See docs/netherlands.md §a.
+
+  - id: NL-KST-37075-4
+    title: "Kamerstukken II 37075, nr. 4 — advies Raad van State en nader rapport (Iwt)"
+    body: Netherlands
+    date: 2026-11-20
+    limite: false
+    file: sources/nl/NL-KST-37075-4_advies-rvs-nader-rapport_2026-11-20.docx
+    url: https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Document(1590c7cd-544c-4edd-8bb2-c01572cb2510)/resource
+    access: public-released
+    notes: >-
+      Advice of the Afdeling advisering W06.26.00123/III, dated 12 Aug 2026 (the wetgevingskalender records 13
+      Aug 2026), with the government's nader rapport of 16 Nov 2026 (document 2026D59733). See
+      docs/netherlands.md §a.
+
+  - id: NL-KST-37075-5
+    title: "Kamerstukken II 37075, nr. 5 — verslag (Iwt)"
+    body: Netherlands
+    date: 2026-12-18
+    limite: false
+    file: sources/nl/NL-KST-37075-5_verslag_2026-12-18.docx
+    url: https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Document(d423b710-cba9-4337-bc8a-7d4b215490a2)/resource
+    access: public-released
+    notes: >-
+      Report of the vaste commissie voor Financiën, adopted 18 Dec 2026 (document 2026D68129): written
+      questions of the parliamentary groups. Next step: the nota naar aanleiding van het verslag. See
+      docs/netherlands.md §a.
 
   - id: NL-MR-BESLUITENLIJST-2026-04-24
     title: "Besluitenlijst ministerraad 24 april 2026 (Iwt naar Raad van State voor advies)"
@@ -525,6 +763,7 @@ documents:
       from 10 Jul 2027; AMLA's crypto-priority role, JATs and FIU coordination; CASP supervision under MiCAR
       passporting + the TFR travel rule (AFM); NL C7 coalition. Not the criminal-law Dir 2018/1673 sibling.
       See docs/netherlands.md §e and TIMELINE 2026-09-25.
+
   - id: NL-KV-AH556-UBO-HANDHAVING
     title: "Kamervragen-antwoord (Aanhangsel 556, 2026Z21934) — handhaving UBO-register bij verenigingen en stichtingen"
     body: Netherlands
@@ -536,6 +775,7 @@ documents:
       BTWwft, per 1 Jan 2026) is the UBO-register enforcer; warning-letter-first, risk-based enforcement; no
       pause of enforcement; UBO-determination handleiding (DFEI/KvK/JenV) in preparation; reaffirms "lastenluw"
       implementation of the new EU UBO rules from 10 Jul 2027. See docs/netherlands.md §d/§e.
+
   - id: NL-AH748-REGELDRUK
     title: "Aanhangsel 748 (2026Z19353) — antwoord Kamervragen Brekelmans/Kisteman (VVD) over regeldruk"
     body: Netherlands
@@ -551,12 +791,13 @@ documents:
       reporting to FIU-Nederland), item 88 (cabinet will investigate a materiality threshold + bulk reporting
       for UBO-register terugmeldingen), item 89 (pseudo-UBO double filing cannot be fully scrapped under the
       AMLR; KVK building a pre-filled UBO form). See docs/netherlands.md §f.
+
   - id: NL-AH-1282684
     title: "Aanhangsel ah-1282684 — antwoord Kamervragen Patijn/Van der Lee over Nederlands standpunt 'Europe Inc.'"
     body: Netherlands
     date: 2026-11-30
     limite: false
-    hosted_file: sources/nl/NL-AH-1282684_kamervragen-antwoord-eu-inc_2026-11-30.pdf
+    file: sources/nl/NL-AH-1282684_kamervragen-antwoord-eu-inc_2026-11-30.pdf
     url: https://zoek.officielebekendmakingen.nl/ah-1282684.html
     notes: >-
       Answer by Minister Vijlbrief (SZW), co-signed by the staatssecretaris van Justitie en Veiligheid, received

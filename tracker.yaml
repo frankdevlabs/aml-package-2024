@@ -48,7 +48,8 @@ instruments:
 # REPURPOSED for a post-adoption tracker: the per-instrument operative-text file
 # set under extracts/ tracks the LIVE Level-2/3 DRAFT instruments out for AMLA
 # consultation (the moving parts), each named <CONSULTATION-ID>_<slice>.md so a
-# later final RTS can be diffed against the consulted draft. One slice per draft.
+# later final RTS can be diffed against the consulted draft. One slice per draft;
+# a final text is the `_final.md` sibling of the same slice.
 extract_slices:
   - cdd-rts-art28                    # RTS on customer due diligence (Art 28(1) AMLR)
   - business-relationships-rts-art19 # RTS on business-relationship/occasional/linked triggers (Art 19(9) AMLR)
@@ -62,6 +63,10 @@ extract_slices:
   - supervisory-colleges-fin-rts-art49   # RTS on the functioning of AML/CFT supervisory colleges — financial sector (Art 49(14) AMLD6)
   - supervisory-colleges-nonfin-rts-art50 # RTS on the functioning of AML/CFT supervisory colleges — non-financial sector (Art 50(13) AMLD6)
   - pecuniary-sanctions-base-amount-guidelines-art53-11 # Guidelines on the base amount for pecuniary sanctions (Art 53(11) AMLD6)
+  - nonfin-risk-profile-rts-art40    # RTS on the risk profile of non-financial obliged entities (Art 40(2) AMLD6)
+  - central-database-rts-art11       # RTS on the AML/CFT central database (Art 11(6) AMLAR)
+  - outsourcing-reliance-guidelines-art18-50 # Guidelines on outsourcing, reliance and third-party arrangements (Arts 18(8)/50 AMLR)
+  - risk-factors-guidelines-art20-69 # Guidelines on risk factors and suspicion indicators (seven AMLR mandates)
 
 # REPURPOSED: post-adoption there are no active co-legislators. These map to the
 # implementation actors surfaced in STATUS.md instead.
@@ -94,10 +99,10 @@ watchlist:
     T1-02:
       tier: T1
       kind: institutional
-      label: "AMLA — Regulatory instruments tracker"
-      url: "https://www.amla.europa.eu/policy/regulatory-instruments_en"
+      label: "AMLA — Single rulebook tracker"
+      url: "https://www.amla.europa.eu/policy/single-rulebook-tracker_en"
       affects: [STATUS.md, TIMELINE.md, docs/amla-pipeline.md]
-      notes: "Forward index of the 40 mandates; benchmark = a final RTS submitted to the Commission / published in the OJ as a Delegated Regulation."
+      notes: "Replaces policy/regulatory-instruments_en (HTTP 410 since 9 Dec 2026, #130). Forward index of the 40 mandates; benchmark = a final RTS submitted to the Commission / published in the OJ as a Delegated Regulation."
     T1-03:
       tier: T1
       kind: institutional
@@ -128,7 +133,7 @@ watchlist:
       label: "NL Wetgevingskalender — Iwt (WGK027204)"
       url: "https://wetgevingskalender.overheid.nl/Regeling/WGK027204"
       affects: [docs/netherlands.md, STATUS.md, TIMELINE.md]
-      notes: "Blocks automated fetching — verify manually. Next observable change: Raad van State advice + submission to the Tweede Kamer (a 36XXX Kamerstuk appears on submission)."
+      notes: "Blocks automated fetching — verify manually. Bill is Kamerstuk 37075 (submitted 20 Nov 2026, verslag 18 Dec 2026). Next observable change: nota naar aanleiding van het verslag."
     T1-06:
       tier: T1
       kind: institutional
