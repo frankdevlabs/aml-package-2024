@@ -73,6 +73,7 @@ each year. Forward-looking dates are AMLA/government **targets**, not completed 
 | 2026-09-03 | **Ongoing-monitoring guidelines consultation closes** (Art 26(5) AMLR; open since 3 Jun 2026, hearing 2 Jul 2026) — status flip to *Closed* on the consultations hub (observed 24 Sep 2026, corroborated by the regulatory-instruments index); final Guidelines to the Commission the next benchmark | [pipeline](docs/amla-pipeline.md) · [extract](extracts/amla/GL-ongoing-monitoring-art26-5_consultation-paper.md) · [triage #92](docs/triage/2026-09-24-issue-92.md) |
 | 2026-09-20 | **Reporting-format ITS consultation closes** (Art 69(3) AMLR; open since 2 Jul 2026, hearing 9 Sep 2026) — status flip to *Closed* on the consultations hub (observed 24 Sep 2026, corroborated by the regulatory-instruments index); final ITS to the Commission the next benchmark | [pipeline](docs/amla-pipeline.md) · [extract](extracts/amla/ITS-reporting-format-art69-3_consultation-paper.md) · [triage #92](docs/triage/2026-09-24-issue-92.md) |
 | 2026-09-25 | **NL Kamervragen answer** (Aanhangsel II 2026/27 nr. 117; min. Van Weel mede namens Financiën) on crypto payments for online CSAM confirms, in the crypto/CASP context, that AMLD6+AMLR implementation is ongoing, that the **AMLR creates a new legal basis for information-sharing between gatekeepers from 10 Jul 2027** (currently absent), and situates **AMLA's crypto-priority role, JATs and FIU coordination** plus CASP supervision under MiCAR + the TFR travel rule (AFM) | [`docs/netherlands.md`](docs/netherlands.md) · [register](sources/README.md) |
+| 2026-10-07 | AMLA opens consultation on **draft RTS — AML/CFT central database** (Art 11(6) AMLAR; 7 Oct – 3 Nov 2026, consulted via a **public hearing on 3 Nov 2026**) — specifies the supervisory information transmitted to the central AML/CFT database and the procedures/formats/timelines; supervisors feed data on themselves, on obliged entities (risk profile/data points drawn from the Art 40(2) AMLD6 RTS — no new reporting burden on obliged entities) and on sanctions/authorisations. Hub count now **11** | [pipeline](docs/amla-pipeline.md) · [extract](extracts/amla/RTS-central-database-art11-6_consultation-paper.md) · [triage #106](docs/triage/2026-10-07-issue-106.md) |
 
 ## Forward look (targets — not yet occurred)
 
@@ -82,6 +83,7 @@ each year. Forward-looking dates are AMLA/government **targets**, not completed 
 | 2026-09-10 | Public hearing on the non-financial-sector risk-profile RTS (Art 40(2) AMLD6) |
 | 2026-09-27 | Non-financial-sector risk-profile RTS consultation closes |
 | 2026-10-06 | Cross-border FIU information-exchange RTS (Art 31(3) AMLD6) consultation closes |
+| 2026-11-03 | AML/CFT central-database RTS (Art 11(6) AMLAR) consultation closes; AMLA public hearing (14:00–16:00 CET) |
 | 2026-H2 | AMLA/EDPB stakeholder event on the information-sharing-partnerships joint Guidelines (Art 75 AMLR) |
 | 2026-09-30 | Group-wide RTS final draft to the Commission |
 | 2027-H1 | AMLA/EDPB **public consultation** on the information-sharing-partnerships joint Guidelines (Art 75 AMLR) |
