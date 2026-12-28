@@ -70,16 +70,15 @@ each year. Forward-looking dates are AMLA/government **targets**, not completed 
 | 2026-09-03 | **NL min. Heinen (Financiën) answers Kamervragen** on the Albanian-resort / Dutch letterbox-firm reporting (Aanhangsel nr. 2923, kenmerk 2026Z13066): confirms the Iwt is expected to be **submitted to the Tweede Kamer before end-2026**, that NL **will use** a member-state option requiring **EDD for domicilieverleners & trust-service providers** but **declines** the option to lower the **UBO threshold to 15%** in high-risk situations, and that NL's negotiated **domicilieverlener registration duty** is now in the package | [`docs/netherlands.md`](docs/netherlands.md) · [register](sources/README.md) |
 | 2026-09-04 | AMLA Chair **Bruna Szego** delivers a speech at the **Central Bank of Montenegro 25th Anniversary Conference** — external outreach; no pipeline move (no new RTS/ITS/GL or consultation) | [AMLA](https://www.amla.europa.eu/resources/news-articles_en) |
 | 2026-09-15 | AMLA leadership external speeches: **Simonas Krepšta** (Executive Board Member) addresses the **Global Conference on Criminal Finances and Cryptoassets**, Luxembourg; **Rikke-Louise Petersen** speaks at the **Nordic Financial Crime & Sanctions Forum** — outreach; no pipeline move | [AMLA](https://www.amla.europa.eu/resources/news-articles_en) |
+| 2026-09-03 | **Ongoing-monitoring guidelines consultation closes** (Art 26(5) AMLR; open since 3 Jun 2026, hearing 2 Jul 2026) — status flip to *Closed* on the consultations hub (observed 24 Sep 2026, corroborated by the regulatory-instruments index); final Guidelines to the Commission the next benchmark | [pipeline](docs/amla-pipeline.md) · [extract](extracts/amla/GL-ongoing-monitoring-art26-5_consultation-paper.md) · [triage #92](docs/triage/2026-09-24-issue-92.md) |
+| 2026-09-20 | **Reporting-format ITS consultation closes** (Art 69(3) AMLR; open since 2 Jul 2026, hearing 9 Sep 2026) — status flip to *Closed* on the consultations hub (observed 24 Sep 2026, corroborated by the regulatory-instruments index); final ITS to the Commission the next benchmark | [pipeline](docs/amla-pipeline.md) · [extract](extracts/amla/ITS-reporting-format-art69-3_consultation-paper.md) · [triage #92](docs/triage/2026-09-24-issue-92.md) |
 
 ## Forward look (targets — not yet occurred)
 
 | Date | Expected event |
 |---|---|
 | 2026-07-10 | AMLA submits first-wave final draft RTS (CDD, business relationships, pecuniary sanctions) to the Commission |
-| 2026-09-03 | Ongoing-monitoring guidelines consultation closes |
-| 2026-09-09 | Public hearing on the reporting-format ITS (Art 69(3) AMLR) |
 | 2026-09-10 | Public hearing on the non-financial-sector risk-profile RTS (Art 40(2) AMLD6) |
-| 2026-09-20 | Reporting-format ITS (Art 69(3) AMLR) consultation closes |
 | 2026-09-27 | Non-financial-sector risk-profile RTS consultation closes |
 | 2026-10-06 | Cross-border FIU information-exchange RTS (Art 31(3) AMLD6) consultation closes |
 | 2026-H2 | AMLA/EDPB stakeholder event on the information-sharing-partnerships joint Guidelines (Art 75 AMLR) |
