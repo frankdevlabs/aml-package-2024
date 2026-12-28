@@ -17,6 +17,8 @@ crypto/CASP dimension — the AMLR gatekeeper information-sharing basis from 10 
 role (see [`netherlands.md`](netherlands.md) §e).
 36.228), the UBO threshold, UBO-register enforcement (DFEI, from 1 Jan 2026), the contested "lastenluw" framing
 (ATR4058), and DNB's adoption of the AMLA risk methodology.
+36.228), the UBO threshold, the contested "lastenluw" framing (ATR4058, and the Nov 2026 VVD "regeldruk" Kamervragen
+Aanhangsel 748 — §f), and DNB's adoption of the AMLA risk methodology.
 
 > Add further Member States here if the tracker's scope widens; give each national source its own attributed
 > block and register it via the `register-document` skill so it lands in [`data/documents.yaml`](../data/documents.yaml).
