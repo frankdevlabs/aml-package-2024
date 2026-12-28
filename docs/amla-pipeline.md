@@ -378,6 +378,18 @@ the *templates* (XBR/XBD, request/response) transmitted over FIU.net.
   (operative framework + guideline structure verbatim; the ~115-page exhaustive risk-factor/indicator catalogues
   elided to page pointers into the committed PDF). — [register](../sources/README.md) · [triage #131](triage/2026-12-21-issue-131.md)
   · https://www.amla.europa.eu/policy/public-consultations/consultation-draft-guidelines-risk-factors_en
+- **AMLA "2026 in review" year-end recap — 23 December 2026.** A communications/graphics recap of
+  2026 progress (HTML standfirst only; full text in the linked PDF). Not a new RTS/ITS/GL or
+  consultation, but it records three facts worth tracking, all AMLA's own **year-end self-report**:
+  (1) **"AMLA has delivered on 15 of its 40 regulatory mandates"** in 2026 — the actual delivery is
+  below the **24-of-40** figure the SPD *planned* for 2026 (treat 15 as AMLA's self-reported actual,
+  not an independent count); (2) a **Thematic Risk Report on the EU crypto-asset sector** is cited as
+  a 2026 output — **not yet retrieved/registered** here, so its contents are **not** asserted; and
+  (3) AMLA and FIUs have **started conducting Joint Analyses** of cross-border suspicious
+  transactions/activities (an operational activity distinct from the Art 31(2)/31(3) FIU-exchange
+  instruments). "Looking ahead to 2027" (implementing the Single Rulebook, selecting the directly
+  supervised institutions, operational capacity) restates already-tracked targets.
+  — https://www.amla.europa.eu/amla-2026-review_en · [triage #133](triage/2026-12-23-issue-133.md)
 
 ## Next benchmark
 
