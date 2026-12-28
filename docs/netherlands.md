@@ -32,7 +32,7 @@ supervision and choose which Member State options to use. It does that in one ac
 - **Cash:** a **€3,000 limit for goods and services** (Art 1.7).
 - **FIU-Nederland:** its independence is laid down in the act, and the **GDPR** governs its processing instead of the
   Wet politiegegevens (Arts 3.2, 3.3, 3.9, 3.10).
-- **Special-category and criminal data:** a separate legal basis for obliged entities (Art 5.13), added after the Raad van
+- **Special-category and criminal data:** a separate legal basis for the supervisors (Art 5.13), added after the Raad van
   State advice.
 - **Evaluation** within five years (Art 7.1), also added after that advice.
 
@@ -83,7 +83,7 @@ Advice W06.26.00123/III of 12 August 2026; the government answered in the *nader
 | Risk of discrimination and exclusion of customers | Explanatory memorandum expanded |
 | Effect on personal data should be evaluated | Included in the evaluation |
 | Which data-protection regime applies to FIU-Nederland? | GDPR instead of the Wet politiegegevens |
-| Basis for special-category and criminal data is too thin | New Art 5.13 |
+| No basis in the bill for supervisors to process special-category and criminal data (Art 70 AMLD6) | New Art 5.13 |
 | Power to delegate in Art 1.2(4) is broad | Kept; explanation clarified |
 | Periodic UBO notifications go too far | Dropped; only on request |
 | Caribbean Netherlands is left out | No alignment; explained |
